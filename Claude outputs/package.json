@@ -1,0 +1,10 @@
+{
+  "name": "pdf-render",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "12.2.0",
+    "github-markdown-css": "5.9.0",
+    "puppeteer": "25.19.0"
+  }
+}
