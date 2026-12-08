@@ -10,7 +10,18 @@
 
 ## A repó célja
 
-Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgozásokat tartalmazza. Minden tétel tárgyanként csoportosítva önálló `.md` fájlban van kidolgozva, a két tételsor (komplex + szakirány) teljes 40 tételéhez. **A tételfájlok helye kizárólag a `Tételek/` mappa** (fájlnév-konvenció: `<Tételszám>-<Neptun kód>-<Rövid cím>.tétel.md`, pl. `K01-GMXMD1MBLF-Menedzsment fogalma, funkciói.tétel.md`); a repó gyökerében csak a `README.md` van.
+Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgozásokat tartalmazza. Minden tétel tárgyanként csoportosítva önálló `.md` fájlban van kidolgozva, a két tételsor (komplex + szakirány) teljes 40 tételéhez. **A tételfájlok helye kizárólag a `Tételek/` mappa** (fájlnév-konvenció: `<Tételszám>-<Neptun kód>-<Rövid cím>.tétel.md`, pl. `K01-GMXMD1MBLF-Menedzsment fogalma, funkciói.tétel.md`); a repó gyökerében csak a `README.md` van (a GitHub-beállítások és a kiadási workflow a `.github/` mappában).
+
+---
+
+## Letöltés (PDF)
+
+Minden tétel PDF-ben is letölthető a repó [Releases](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases) oldaláról: kiadásonként egy zip, tételenként egy A4-es PDF-fel.
+
+- **Legfrissebb kiadás:** [Releases → Latest](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/latest)
+- **1.0.0 (2026-12-08):** [MM_BSC_Zarovizsga-1.0.0-pdf.zip](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/download/1.0.0/MM_BSC_Zarovizsga-1.0.0-pdf.zip) — mind a 40 tétel, 410 oldal (kb. 12 MB)
+
+A PDF-eket a `.github/workflows/release-pdfs.yml` workflow készíti automatikusan, amikor egy kiadás publikálásra kerül; a kiadás tagjének a `main` branch egy commitjára kell mutatnia. A Mermaid-diagramok képként, a szöveg a GitHub saját Markdown-renderelőjével készül, így a PDF a github.com-on látható megjelenést követi. A diagramok a PDF-ben statikusak, és a nem kiférő magas diagram a következő oldalra kerül.
 
 ---
 
@@ -99,6 +110,12 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
 ```
 /
 ├── README.md                                           # Ez a fájl
+├── .github/
+│   ├── workflows/release-pdfs.yml                      # Kiadáskor a Tételek/ összes .md-jét PDF-be rendereli, és zipként a kiadáshoz csatolja
+│   ├── pdf-render/                                     # A workflow renderelő szkriptje (render-pdfs.mjs) és npm-függőségei (package.json)
+│   ├── ISSUE_TEMPLATE/issue-sablon.md
+│   └── CODEOWNERS
+│
 ├── Források/                                           # Tantárgyi forrásanyagok tantárgyanként
 │   ├── HR menedzsment és vezetési technikák (GMXHR1MBLF)/
 │   ├── Integrált vállalatirányítási rendszerek (GMXIV2MBLF)/
@@ -106,8 +123,12 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
 │   ├── Menedzsment információs rendszerek (GMXIR1MBLF)/
 │   ├── Számítógépes folyamatmenedzsment (GMXSF2MBLF)/
 │   ├── Vezetői számvitel és controlling (GIXVS2MBLF)/
+│   ├── Vállalati és üzleti hálózatmenedzsment (GMXVU2MBLF)/
 │   ├── MM-Komplex-Záróvizsgatételsor-F-tanterv_2026.pdf
-│   └── MM-Vállalatirányítás-Záróvizsgatételsor-F-tanterv_2026.pdf
+│   ├── MM-Vállalatirányítás-Záróvizsgatételsor-F-tanterv_2026.pdf
+│   ├── MM_F_Magyar_Levelezo_2023_spec-1.xlsx              # Tanterv (F-tanterv, 2023-as specifikáció)
+│   ├── Az_Obudai_Egyetem_Tanulmanyi_Ugyrendje_20260521.pdf  # Egyetemi szabályzat
+│   └── OE_Hallgatoi_kovetelmenyrendszer_alairt.pdf          # Egyetemi szabályzat
 │
 ├── Kontextus fájlok/                                   # Tantárgy-szintű kontextusanyagok + Tétel-Tárgy Mátrix
 │   ├── Tétel-Tárgy Mátrix.md
@@ -167,7 +188,9 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
 
 ---
 
-## Jelenlegi állapot (2026-11-06)
+## Jelenlegi állapot (2026-12-08)
+
+**Legutóbbi kiadás:** [1.0.0](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/tag/1.0.0) (2026-12-08) — mind a 40 tétel kidolgozva; ✅ 27 · 🔎 12 · ⏳ 1.
 
 ### Befejezett tantárgyak (7/7):
 
@@ -193,7 +216,6 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
 
 ---
 
-Az `.md` fájlok PDF-be rendereléséhez az alábbi web toolt ajánlom:
-[Markdown to PDF Converter](https://www.innateblogger.com/p/markdown-to-pdf.html)
+A tételek PDF-változata a [Letöltés (PDF)](#letöltés-pdf) szakaszban leírt kiadásokból tölthető le.
 
-*Utolsó frissítés: 2026. november 6. — A „Tételsorok” táblázatok # oszlopa a tételfájlra mutató relatív hivatkozás (40 sor). Ezt megelőzően: A „Tételsorok” táblázatokban az Állapot és a Revízió oszlop egyesítve (egy Állapot oszlop a legutóbbi revíziós állapottal); K10: a ma futtatott revízió forrás hiányában (LEV_3, Borgulya 2006, Milkovich–Glueck 1995, Armstrong–Taylor 2016) nem módosított semmit, a tétel állapota ⏳. Ezt megelőzően: A V16–V20 tételek és a GMXVU2MBLF kontextusfájl bővítése a két új e-könyv (Barabási: *Linked*, 2014; Håkansson & Snehota szerk.: *No Business Is an Island*, 2017) alapján; V16 ✅, V17–V20 🔎. A korábbi változások részletei az egyes commitoknál találhatók.*
+*Utolsó frissítés: 2026. december 8. — Az 1.0.0 kiadás: új Letöltés (PDF) szakasz, a kiadási workflow és a `.github/` mappa a repó szerkezetében, a Források/ új fájljai (GMXVU2MBLF mappa, tanterv, egyetemi szabályzatok); a PDF-készítéshez korábban ajánlott web tool helyett a kiadások zipje. Ezt megelőzően (2026. november 6.): A „Tételsorok” táblázatok # oszlopa a tételfájlra mutató relatív hivatkozás (40 sor). A korábbi változások részletei az egyes commitoknál találhatók.*
