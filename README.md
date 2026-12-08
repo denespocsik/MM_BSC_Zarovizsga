@@ -8,20 +8,46 @@
 
 ---
 
-## A repó célja
+## Letöltés (PDF)
 
-Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgozásokat tartalmazza. Minden tétel tárgyanként csoportosítva önálló `.md` fájlban van kidolgozva, a két tételsor (komplex + szakirány) teljes 40 tételéhez. **A tételfájlok helye kizárólag a `Tételek/` mappa** (fájlnév-konvenció: `<Tételszám>-<Neptun kód>-<Rövid cím>.tétel.md`, pl. `K01-GMXMD1MBLF-Menedzsment fogalma, funkciói.tétel.md`); a repó gyökerében csak a `README.md` van (a GitHub-beállítások és a kiadási workflow a `.github/` mappában).
+Mind a 40 tétel letölthető PDF-ként, és bármilyen számítógépen, tableten vagy telefonon elolvasható. Ehhez nem kell regisztrálni, és nem kell semmilyen programot telepíteni.
+
+### 1. lépés: Töltsd le a fájlt
+
+Kattints erre a linkre: **[⬇️ Tételek letöltése (PDF, kb. 12 MB)](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/download/1.0.0/MM_BSC_Zarovizsga-1.0.0-pdf.zip)**
+
+A letöltés magától elindul. Egyetlen fájl érkezik, a neve `MM_BSC_Zarovizsga-1.0.0-pdf.zip`. Ez egy tömörített (ún. zip) fájl, amelyben mind a 40 tétel benne van.
+
+> **Ha a link nem működik, vagy a legújabb változatot keresed:** nyisd meg a [legfrissebb kiadás oldalát](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/latest), görgess le az **Assets** feliratig, és kattints a `-pdf.zip` végű fájlra. A **Source code** kezdetű fájlokra ne kattints, azokban nincsenek PDF-ek.
+
+### 2. lépés: Bontsd ki a zip fájlt
+
+A letöltött fájl a **Letöltések** mappába kerül.
+
+- **Windows:** Nyisd meg a Fájlkezelőt (a sárga mappa ikon a tálcán), és bal oldalt kattints a **Letöltések** mappára. Kattints a jobb egérgombbal a letöltött fájlra, válaszd az **Összes kibontása…** lehetőséget, majd kattints a **Kibontás** gombra. Létrejön egy új mappa, benne a PDF-ekkel.
+- **Mac:** Nyisd meg a Findert, és kattints a **Letöltések** mappára. Kattints duplán a letöltött fájlra. A Mac magától kibontja egy új mappába.
+- **Telefon vagy tablet:** Nyisd meg a **Fájlok** alkalmazást, majd a **Letöltések** mappát. Koppints a letöltött fájlra; ha a telefon rákérdez, válaszd a **Kibontás** lehetőséget.
+
+### 3. lépés: Nyisd meg a tételt
+
+Kattints duplán (telefonon koppints) bármelyik PDF-re. A tétel megnyílik a gépen lévő PDF-olvasóban vagy a böngészőben.
+
+**Így találod meg a keresett tételt:**
+
+- A fájlnév eleje mutatja, melyik tételről van szó: **K** = komplex gazdasági tételsor (K01–K20), **V** = vállalatirányítási tételsor (V01–V20). A szám a tétel sorszáma.
+- Példa: a `K04-GMXMD1MBLF-Szervezetek, szervezeti formák.tétel.pdf` a komplex tételsor 4. tétele.
+- A fájlok sorszám szerint, egymás után következnek. Az összes tétel címe és állapota lent, a [Tételsorok](#tételsorok) táblázatban látható.
+
+**Jó tudni:**
+
+- Ha egy ábra túl kicsi, nagyíts rá: Windowson tartsd lenyomva a **Ctrl** billentyűt, és görgess az egérrel; Macen nyomd meg a **Cmd** és a **+** billentyűt; telefonon húzd szét két ujjal.
+- Néhány tételben egy **⚠️ Tartalmi hiány** szakasz jelzi, ha a tananyag nem fedett le mindent, amit a tétel kér.
 
 ---
 
-## Letöltés (PDF)
+## A repó célja
 
-Minden tétel PDF-ben is letölthető a repó [Releases](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases) oldaláról: kiadásonként egy zip, tételenként egy A4-es PDF-fel.
-
-- **Legfrissebb kiadás:** [Releases → Latest](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/latest)
-- **1.0.0 (2026-12-08):** [MM_BSC_Zarovizsga-1.0.0-pdf.zip](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/download/1.0.0/MM_BSC_Zarovizsga-1.0.0-pdf.zip) — mind a 40 tétel, 410 oldal (kb. 12 MB)
-
-A PDF-eket a `.github/workflows/release-pdfs.yml` workflow készíti automatikusan, amikor egy kiadás publikálásra kerül; a kiadás tagjének a `main` branch egy commitjára kell mutatnia. A Mermaid-diagramok képként, a szöveg a GitHub saját Markdown-renderelőjével készül, így a PDF a github.com-on látható megjelenést követi. A diagramok a PDF-ben statikusak, és a nem kiférő magas diagram a következő oldalra kerül.
+Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgozásokat tartalmazza. Minden tétel tárgyanként csoportosítva önálló `.md` fájlban van kidolgozva, a két tételsor (komplex + szakirány) teljes 40 tételéhez. **A tételfájlok helye kizárólag a `Tételek/` mappa** (fájlnév-konvenció: `<Tételszám>-<Neptun kód>-<Rövid cím>.tétel.md`, pl. `K01-GMXMD1MBLF-Menedzsment fogalma, funkciói.tétel.md`); a repó gyökerében csak a `README.md` van (a GitHub-beállítások és a kiadási workflow a `.github/` mappában).
 
 ---
 
@@ -218,4 +244,4 @@ A PDF-eket a `.github/workflows/release-pdfs.yml` workflow készíti automatikus
 
 A tételek PDF-változata a [Letöltés (PDF)](#letöltés-pdf) szakaszban leírt kiadásokból tölthető le.
 
-*Utolsó frissítés: 2026. december 8. — Az 1.0.0 kiadás: új Letöltés (PDF) szakasz, a kiadási workflow és a `.github/` mappa a repó szerkezetében, a Források/ új fájljai (GMXVU2MBLF mappa, tanterv, egyetemi szabályzatok); a PDF-készítéshez korábban ajánlott web tool helyett a kiadások zipje. Ezt megelőzően (2026. november 6.): A „Tételsorok” táblázatok # oszlopa a tételfájlra mutató relatív hivatkozás (40 sor). A korábbi változások részletei az egyes commitoknál találhatók.*
+*Utolsó frissítés: 2026. december 8. — A Letöltés (PDF) szakasz átírása lépésenkénti, laikusoknak is követhető útmutatóvá (letöltés, kibontás Windowson, Macen és telefonon, megnyitás), és áthelyezése „A repó célja” elé. Ezt megelőzően: Az 1.0.0 kiadás: új Letöltés (PDF) szakasz, a kiadási workflow és a `.github/` mappa a repó szerkezetében, a Források/ új fájljai (GMXVU2MBLF mappa, tanterv, egyetemi szabályzatok); a PDF-készítéshez korábban ajánlott web tool helyett a kiadások zipje. A korábbi változások részletei az egyes commitoknál találhatók.*
