@@ -10,15 +10,18 @@
 
 ## Letöltés (PDF)
 
-Mind a 40 tétel letölthető PDF-ként, és bármilyen számítógépen, tableten vagy telefonon elolvasható. Ehhez nem kell regisztrálni, és nem kell semmilyen programot telepíteni.
+A tételek két csomagban tölthetők le PDF-ként: egy a Vállalatirányítás szakiránynak, egy a Projektmenedzser specializációnak. A PDF-ek bármilyen számítógépen, tableten vagy telefonon elolvashatók. Ehhez nem kell regisztrálni, és nem kell semmilyen programot telepíteni.
 
 ### 1. lépés: Töltsd le a fájlt
 
-Kattints erre a linkre: **[⬇️ Tételek letöltése (PDF, kb. 12 MB)](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/download/1.0.0/MM_BSC_Zarovizsga-1.0.0-pdf.zip)**
+Kattints a szakirányodnak megfelelő linkre:
 
-A letöltés magától elindul. Egyetlen fájl érkezik, a neve `MM_BSC_Zarovizsga-1.0.0-pdf.zip`. Ez egy tömörített (ún. zip) fájl, amelyben mind a 40 tétel benne van.
+- **Vállalatirányítás szakirány:** **[⬇️ Vállalatirányítás csomag letöltése (PDF, zip)](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/latest/download/MM_BSC_Zarovizsga-Vallalatiranyitas-pdf.zip)** — a komplex (K01–K20) és a vállalatirányítási (V01–V20) tételsor, összesen 40 tétel.
+- **Projektmenedzser specializáció:** **[⬇️ Projektmenedzser csomag letöltése (PDF, zip)](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/latest/download/MM_BSC_Zarovizsga-Projektmenedzser-pdf.zip)** — a komplex (K01–K20) és a projektmenedzser (P01–P20) tételsor, összesen 40 tétel.
 
-> **Ha a link nem működik, vagy a legújabb változatot keresed:** nyisd meg a [legfrissebb kiadás oldalát](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/latest), görgess le az **Assets** feliratig, és kattints a `-pdf.zip` végű fájlra. A **Source code** kezdetű fájlokra ne kattints, azokban nincsenek PDF-ek.
+A letöltés magától elindul. Egyetlen fájl érkezik, a neve `MM_BSC_Zarovizsga-Vallalatiranyitas-pdf.zip` vagy `MM_BSC_Zarovizsga-Projektmenedzser-pdf.zip`. Ez egy tömörített (ún. zip) fájl, amelyben a csomag mind a 40 tétele benne van. A link mindig a legfrissebb kiadást tölti le.
+
+> **Ha a link nem működik, vagy a legújabb változatot keresed:** nyisd meg a [legfrissebb kiadás oldalát](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/latest), görgess le az **Assets** feliratig, és kattints a szakirányodnak megfelelő `-pdf.zip` végű fájlra (`…-Vallalatiranyitas-pdf.zip` vagy `…-Projektmenedzser-pdf.zip`). A **Source code** kezdetű fájlokra ne kattints, azokban nincsenek PDF-ek.
 
 ### 2. lépés: Bontsd ki a zip fájlt
 
@@ -34,7 +37,7 @@ Kattints duplán (telefonon koppints) bármelyik PDF-re. A tétel megnyílik a g
 
 **Így találod meg a keresett tételt:**
 
-- A fájlnév eleje mutatja, melyik tételről van szó: **K** = komplex gazdasági tételsor (K01–K20), **V** = vállalatirányítási tételsor (V01–V20). A szám a tétel sorszáma.
+- A fájlnév eleje mutatja, melyik tételről van szó: **K** = komplex gazdasági tételsor (K01–K20), **V** = vállalatirányítási tételsor (V01–V20), **P** = projektmenedzser tételsor (P01–P20). A szám a tétel sorszáma.
 - Példa: a `K04-GMXMD1MBLF-Szervezetek, szervezeti formák.tétel.pdf` a komplex tételsor 4. tétele.
 - A fájlok sorszám szerint, egymás után következnek. Az összes tétel címe és állapota lent, a [Tételsorok](#tételsorok) táblázatban látható.
 
@@ -115,6 +118,33 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
 
 
 
+### C) Projektmenedzser specializáció tételsor (20 tétel)
+
+| # | Tétel rövid címe | Neptun kód |
+| --- | ---------------------------------------------- | ---------- |
+| [P01](Tételek/P01-GIEAV2MBLF-Szervezeti%20v%C3%A1ltoz%C3%A1sok%20k%C3%B6rnyezeti%20felt%C3%A9telei%20%C3%A9s%20t%C3%ADpusai.t%C3%A9tel.md) | Szervezeti változások környezeti feltételei és típusai | GIEAV2MBLF |
+| [P02](Tételek/P02-GIEAV2MBLF-V%C3%A1ltoz%C3%A1smenedzsment%20fogalma,%20modelljei%20%C3%A9s%20folyamata.t%C3%A9tel.md) | Változásmenedzsment fogalma, modelljei és folyamata | GIEAV2MBLF |
+| [P03](Tételek/P03-GIEAV2MBLF-V%C3%A1ltoz%C3%A1sok%20hum%C3%A1n%20oldala%20%C3%A9s%20a%20szervezeti%20kult%C3%BAra.t%C3%A9tel.md) | Változások humán oldala és a szervezeti kultúra | GIEAV2MBLF |
+| [P04](Tételek/P04-GIEAV2MBLF-V%C3%A1ls%C3%A1g%20fogalma,%20t%C3%ADpusai%20%C3%A9s%20v%C3%A1ls%C3%A1gkezel%C3%A9si%20strat%C3%A9gi%C3%A1k.t%C3%A9tel.md) | Válság fogalma, típusai és válságkezelési stratégiák | GIEAV2MBLF |
+| [P05](Tételek/P05-GIEAV2MBLF-V%C3%A1ltoz%C3%A1smenedzsment%20stakeholderei%20%C3%A9s%20a%20vezet%C5%91%20szerepe.t%C3%A9tel.md) | Változásmenedzsment stakeholderei és a vezető szerepe | GIEAV2MBLF |
+| [P06](Tételek/P06-GKEPF2MBNF-Struktur%C3%A1lt%20finansz%C3%ADroz%C3%A1s%20%C3%A9s%20szindik%C3%A1lt%20hitelez%C3%A9s.t%C3%A9tel.md) | Strukturált finanszírozás és szindikált hitelezés | GKEPF2MBNF |
+| [P07](Tételek/P07-GKEPF2MBNF-Projektfinansz%C3%ADroz%C3%A1s%20fogalma,%20modelljei%20%C3%A9s%20szerz%C5%91d%C3%A9st%C3%ADpusai.t%C3%A9tel.md) | Projektfinanszírozás fogalma, modelljei és szerződéstípusai | GKEPF2MBNF |
+| [P08](Tételek/P08-GKEPF2MBNF-Projektfinansz%C3%ADroz%C3%A1s%20kieg%C3%A9sz%C3%ADt%C5%91%20forr%C3%A1sai.t%C3%A9tel.md) | Projektfinanszírozás kiegészítő forrásai | GKEPF2MBNF |
+| [P09](Tételek/P09-GKEPF2MBNF-Projektkontrolling%20helye%20a%20f%C3%B3kusz-%20%C3%A9s%20tud%C3%A1ster%C3%BCletek%20ment%C3%A9n.t%C3%A9tel.md) | Projektkontrolling helye a fókusz- és tudásterületek mentén | GKEPF2MBNF |
+| [P10](Tételek/P10-GKEPF2MBNF-Projekth%C3%A1romsz%C3%B6g%20kontrollingja%20%C3%A9s%20az%20EVM.t%C3%A9tel.md) | Projektháromszög kontrollingja és az EVM | GKEPF2MBNF |
+| [P11](Tételek/P11-GMEFM2MBLF-%C3%9Czleti%20folyamat%20jellemz%C5%91i,%20modellje%20%C3%A9s%20oszt%C3%A1lyai.t%C3%A9tel.md) | Üzleti folyamat jellemzői, modellje és osztályai | GMEFM2MBLF |
+| [P12](Tételek/P12-GMEFM2MBLF-Folyamatok%20h%C3%A1romszint%C5%B1%20m%C3%A9r%C3%A9si%20rendszere%20%C3%A9s%20az%20indik%C3%A1torok.t%C3%A9tel.md) | Folyamatok háromszintű mérési rendszere és az indikátorok | GMEFM2MBLF |
+| [P13](Tételek/P13-GMEFM2MBLF-Vev%C5%91i%20el%C3%A9gedetts%C3%A9get%20meghat%C3%A1roz%C3%B3%20t%C3%A9nyez%C5%91k.t%C3%A9tel.md) | Vevői elégedettséget meghatározó tényezők | GMEFM2MBLF |
+| [P14](Tételek/P14-GMEFM2MBLF-Min%C5%91s%C3%A9g%C3%BCgyi%20rendszerek%20szintjei.t%C3%A9tel.md) | Minőségügyi rendszerek szintjei | GMEFM2MBLF |
+| [P15](Tételek/P15-GMEFM2MBLF-Nemmegfelel%C5%91%20term%C3%A9k%20kezel%C3%A9se%20-%20jav%C3%ADt%C3%A1s,%20helyesb%C3%ADt%C3%A9s,%20megel%C5%91z%C3%A9s.t%C3%A9tel.md) | Nemmegfelelő termék kezelése - javítás, helyesbítés, megelőzés | GMEFM2MBLF |
+| [P16](Tételek/P16-GKEPP2MBNF-Projektportf%C3%B3li%C3%B3-menedzsment%20fogalmi%20rendszere,%20szerepl%C5%91i%20%C3%A9s%20%C3%A9letciklusa.t%C3%A9tel.md) | Projektportfólió-menedzsment fogalmi rendszere, szereplői és életciklusa | GKEPP2MBNF |
+| [P17](Tételek/P17-GKEPP2MBNF-Portf%C3%B3li%C3%B3%20strat%C3%A9giai%20menedzsmentje%20%C3%A9s%20governance-a.t%C3%A9tel.md) | Portfólió stratégiai menedzsmentje és governance-a | GKEPP2MBNF |
+| [P18](Tételek/P18-GKEPP2MBNF-Portf%C3%B3li%C3%B3menedzsment%20v%C3%A9grehajt%C3%A1si%20folyamata,%20monitoring%20%C3%A9s%20kontrolling.t%C3%A9tel.md) | Portfóliómenedzsment végrehajtási folyamata, monitoring és kontrolling | GKEPP2MBNF |
+| [P19](Tételek/P19-GKEPP2MBNF-Programmenedzsment%20-%20strat%C3%A9giai%20%C3%B6sszehangol%C3%A1s,%20benefits%20%C3%A9s%20stakeholder%20engagement.t%C3%A9tel.md) | Programmenedzsment - stratégiai összehangolás, benefits és stakeholder engagement | GKEPP2MBNF |
+| [P20](Tételek/P20-GKEPP2MBNF-Kapacit%C3%A1s-,%20%C3%A9rt%C3%A9k-%20%C3%A9s%20kock%C3%A1zatmenedzsment%20a%20portf%C3%B3li%C3%B3ban.t%C3%A9tel.md) | Kapacitás-, érték- és kockázatmenedzsment a portfólióban | GKEPP2MBNF |
+
+> A P-tételeket szaktársak dolgozzák ki és gondozzák; revíziós állapotukat ez a repó nem követi.
+
 ---
 
 ## Tantárgyak összefoglalása
@@ -129,6 +159,8 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
 | Integrált vállalatirányítási rendszerek | GMXIV2MBLF | V11–V15 (5 tétel) | ✅ Teljes   |
 | Vállalati és üzleti hálózatmenedzsment  | GMXVU2MBLF | V16–V20 (5 tétel) | ✅ Teljes   |
 
+A Projektmenedzser tételsor (P01–P20) Neptun kódjai: GIEAV2MBLF (P01–P05), GKEPF2MBNF (P06–P10), GMEFM2MBLF (P11–P15), GKEPP2MBNF (P16–P20). Ezek állapotát ez a repó nem követi.
+
 ---
 
 ## A repó szerkezete
@@ -137,7 +169,7 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
 /
 ├── README.md                                           # Ez a fájl
 ├── .github/
-│   ├── workflows/release-pdfs.yml                      # Kiadáskor a Tételek/ összes .md-jét PDF-be rendereli, és zipként a kiadáshoz csatolja
+│   ├── workflows/release-pdfs.yml                      # Kiadáskor a Tételek/ összes .md-jét PDF-be rendereli, és két zipként csatolja a kiadáshoz: Vállalatirányítás (K+V) és Projektmenedzser (K+P)
 │   ├── pdf-render/                                     # A workflow renderelő szkriptje (render-pdfs.mjs) és npm-függőségei (package.json)
 │   ├── ISSUE_TEMPLATE/issue-sablon.md
 │   └── CODEOWNERS
@@ -169,7 +201,7 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
 │   ├── Váll.Irány III. - Integrált vállalatirányítási rendszerek (GMXIV2MBLF).kontextus.md
 │   └── Váll.Irány IV. - Vállalati és üzleti hálózatmenedzsment (GMXVU2MBLF).kontextus.md
 │
-└── Tételek/                                            # Az összes kidolgozott tétel — egyenként *.tétel.md fájlban
+└── Tételek/                                            # Az összes kidolgozott tétel — egyenként *.tétel.md fájlban (P01–P20: szaktársi hozzájárulás)
     ├── K01-GMXMD1MBLF-Menedzsment fogalma, funkciói.tétel.md
     ├── K02-GMXMD1MBLF-Menedzsment irányzatok.tétel.md
     ├── K03-GMXMD1MBLF-Tervezés.tétel.md
@@ -209,7 +241,28 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
     ├── V17-GMXVU2MBLF-Üzleti hálózatok kölcsönhatásait befolyásoló tényezők.tétel.md
     ├── V18-GMXVU2MBLF-Hálózati működés és szempontjai.tétel.md
     ├── V19-GMXVU2MBLF-Üzleti kölcsönhatások hálózatalapú megközelítése.tétel.md
-    └── V20-GMXVU2MBLF-Hálózati üzleti stratégia.tétel.md
+    ├── V20-GMXVU2MBLF-Hálózati üzleti stratégia.tétel.md
+    ├── P01-GIEAV2MBLF-Szervezeti változások környezeti feltételei és típusai.tétel.md
+    ├── P02-GIEAV2MBLF-Változásmenedzsment fogalma, modelljei és folyamata.tétel.md
+    ├── P03-GIEAV2MBLF-Változások humán oldala és a szervezeti kultúra.tétel.md
+    ├── P04-GIEAV2MBLF-Válság fogalma, típusai és válságkezelési stratégiák.tétel.md
+    ├── P05-GIEAV2MBLF-Változásmenedzsment stakeholderei és a vezető szerepe.tétel.md
+    ├── P06-GKEPF2MBNF-Strukturált finanszírozás és szindikált hitelezés.tétel.md
+    ├── P07-GKEPF2MBNF-Projektfinanszírozás fogalma, modelljei és szerződéstípusai.tétel.md
+    ├── P08-GKEPF2MBNF-Projektfinanszírozás kiegészítő forrásai.tétel.md
+    ├── P09-GKEPF2MBNF-Projektkontrolling helye a fókusz- és tudásterületek mentén.tétel.md
+    ├── P10-GKEPF2MBNF-Projektháromszög kontrollingja és az EVM.tétel.md
+    ├── P11-GMEFM2MBLF-Üzleti folyamat jellemzői, modellje és osztályai.tétel.md
+    ├── P12-GMEFM2MBLF-Folyamatok háromszintű mérési rendszere és az indikátorok.tétel.md
+    ├── P13-GMEFM2MBLF-Vevői elégedettséget meghatározó tényezők.tétel.md
+    ├── P14-GMEFM2MBLF-Minőségügyi rendszerek szintjei.tétel.md
+    ├── P15-GMEFM2MBLF-Nemmegfelelő termék kezelése - javítás, helyesbítés, megelőzés.tétel.md
+    ├── P16-GKEPP2MBNF-Projektportfólió-menedzsment fogalmi rendszere, szereplői és életciklusa.tétel.md
+    ├── P17-GKEPP2MBNF-Portfólió stratégiai menedzsmentje és governance-a.tétel.md
+    ├── P18-GKEPP2MBNF-Portfóliómenedzsment végrehajtási folyamata, monitoring és kontrolling.tétel.md
+    ├── P19-GKEPP2MBNF-Programmenedzsment - stratégiai összehangolás, benefits és stakeholder engagement.tétel.md
+    ├── P20-GKEPP2MBNF-Kapacitás-, érték- és kockázatmenedzsment a portfólióban.tétel.md
+    └── abrak/                                          # A P-tételek ábrái (JPG)
 ```
 
 ---
@@ -245,4 +298,4 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
 
 A tételek PDF-változata a [Letöltés (PDF)](#letöltés-pdf) szakaszban leírt kiadásokból tölthető le.
 
-*Utolsó frissítés: 2026. december 12. — Új szabály: a Projektmenedzser specializáció P01–P20 tételei szaktársi hozzájárulásként kerülnek a `Tételek/` mappába, a Claude projektben nem szerkesztjük őket. A korábbi változások részletei az egyes commitoknál találhatók.*
+*Utolsó frissítés: 2026. december 12. — Két letöltési csomag (Vállalatirányítás: K+V, Projektmenedzser: K+P) verziószám nélküli „latest” linkekkel, új C) tételsor-táblázat a P01–P20 tételekkel. A korábbi változások részletei az egyes commitoknál találhatók.*
