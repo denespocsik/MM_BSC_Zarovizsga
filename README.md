@@ -8,7 +8,7 @@
 
 ---
 
-## Letöltés (PDF)
+## 📦 Letöltés (PDF)
 
 A tételek két csomagban tölthetők le PDF-ként: egy a Vállalatirányítás szakiránynak, egy a Projektmenedzser specializációnak. A PDF-ek bármilyen számítógépen, tableten vagy telefonon elolvashatók. Ehhez nem kell regisztrálni, és nem kell semmilyen programot telepíteni.
 
