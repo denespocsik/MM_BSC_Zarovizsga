@@ -38,6 +38,7 @@ A munkamappa a `Záróvizsga` mappa. Az útvonalak ehhez képest relatívak.
 
 - A PDF, PPT/PPTX, DOCX és XLSX fájlokat a megfelelő olvasó skill-lel nyisd meg (pdf-reading, pptx, docx, xlsx). A szkennelt, kép alapú PDF-et (pl. egy tantárgynyilvántartó adatlapot) oldalanként vizuálisan olvasd el. Ha egy fájl nem olvasható, azt jelezd, ne találgass a tartalmáról.
 - **Csak a(z) {{TÉTEL}} tételfájlt**, a `README.md`-t és a `Tétel-Tárgy Mátrix.md`-t módosíthatod. Forrásfájlt, kontextusfájlt, más tételt ne módosíts, ne mozgass és ne törölj.
+- **A `P` betűjelű tételek (P01–P20, Projektmenedzser specializáció) nem tartoznak a projekt hatókörébe.** Ezeket szaktársak gondozzák; nincs hozzájuk forrásmappa és kontextusfájl. Ha a(z) {{TÉTEL}} P-tétel, a revíziót ne kezdd el, hanem jelezd; P-tételfájlt semmilyen esetben ne módosíts.
 - **Gitben soha semmit ne végezz el**: nincs `git add`, `git commit`, `git push`, `git stash`, `git checkout` vagy `git reset`. A commit mindig a futtató feladata. Te csak a commit-üzenetet javasolod a 6. fázisban. Olvasó parancsot (`git status`, `git diff`) futtathatsz, ha a 6. fázishoz szükséges.
 - Módosításkor tartsd meg a fájl kódolását (UTF-8) és **eredeti sorvégjeleit** (a mappában vegyesen fordul elő CRLF és LF). A fájlt helyben szerkeszd, ne gépeld újra emlékezetből a teljes tartalmát.
 - **Webes keresést ne használj.** A revízió kizárólag a mappában lévő anyagokra épül.

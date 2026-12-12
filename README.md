@@ -47,7 +47,7 @@ Kattints duplán (telefonon koppints) bármelyik PDF-re. A tétel megnyílik a g
 
 ## A repó célja
 
-Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgozásokat tartalmazza. Minden tétel tárgyanként csoportosítva önálló `.md` fájlban van kidolgozva, a két tételsor (komplex + szakirány) teljes 40 tételéhez. **A tételfájlok helye kizárólag a `Tételek/` mappa** (fájlnév-konvenció: `<Tételszám>-<Neptun kód>-<Rövid cím>.tétel.md`, pl. `K01-GMXMD1MBLF-Menedzsment fogalma, funkciói.tétel.md`); a repó gyökerében csak a `README.md` van (a GitHub-beállítások és a kiadási workflow a `.github/` mappában).
+Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgozásokat tartalmazza. Minden tétel tárgyanként csoportosítva önálló `.md` fájlban van kidolgozva, a két tételsor (komplex + szakirány) teljes 40 tételéhez. **A tételfájlok helye kizárólag a `Tételek/` mappa** (fájlnév-konvenció: `<Tételszám>-<Neptun kód>-<Rövid cím>.tétel.md`, pl. `K01-GMXMD1MBLF-Menedzsment fogalma, funkciói.tétel.md`); a repó gyökerében csak a `README.md` van (a GitHub-beállítások és a kiadási workflow a `.github/` mappában). A `Tételek/` mappában a Projektmenedzser specializáció tételei (P01–P20) is helyet kapnak, ezeket szaktársak gondozzák (lásd a [Megjegyzések](#megjegyzések) szakaszt).
 
 ---
 
@@ -234,6 +234,7 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
 
 ## Megjegyzések
 
+- **Projektmenedzser specializáció (P01–P20):** A `Tételek/` mappában megjelenő P01–P20 tételeket szaktársak dolgozzák ki és gondozzák; a repó ehhez közös tárolóként szolgál. A P-tételekhez nem tartozik forrásmappa (`Források/`), kontextusfájl (`Kontextus fájlok/`) és revíziós nyilvántartás; a Claude projektben nem dolgozzuk ki, nem revideáljuk és nem szerkesztjük őket. A forrás- és kontextusfájlokat, valamint a K- és V-tételek kidolgozási szabályait a P-tételek nem érintik.
 - A **K5 (Vezetői stílusok)** és **K11 (Vezetés fogalma és vezetői szerepek)** tételek között tematikai átfedés van; az előbbi a Menedzsment alapjai, az utóbbi a HR menedzsment tárgyban tanult.
 - A **K20 (BSC)** és **V7 (BSC + VIR/BI)** mindkét tételsorban szerepel, de eltérő mélységgel és kontextussal.
 - A **GMXVU2MBLF** tantárgy előadásanyaga angol nyelvű (*Organizational networks*), a kötelező irodalom Barabási Albert-László: *Behálózva* (Open Books, 2022) — a forrásmappában 2026-11-06-tól az angol eredeti (*Linked*, 2014, .azw3). Az IMP-vonalhoz a mappában Håkansson & Snehota (szerk., 2017): *No Business Is an Island* (.epub) van, amely **nem** a syllabus ajánlott *Határtalan hálózatok* (2010) kötete; a V17–V20 tételek a 2017-es kötetre fejezetszerzős hivatkozással támaszkodnak, a 2010-es mű a Beszerzendő anyagok táblázatban marad.
@@ -244,4 +245,4 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
 
 A tételek PDF-változata a [Letöltés (PDF)](#letöltés-pdf) szakaszban leírt kiadásokból tölthető le.
 
-*Utolsó frissítés: 2026. december 8. — A Letöltés (PDF) szakasz átírása lépésenkénti, laikusoknak is követhető útmutatóvá (letöltés, kibontás Windowson, Macen és telefonon, megnyitás), és áthelyezése „A repó célja” elé. Ezt megelőzően: Az 1.0.0 kiadás: új Letöltés (PDF) szakasz, a kiadási workflow és a `.github/` mappa a repó szerkezetében, a Források/ új fájljai (GMXVU2MBLF mappa, tanterv, egyetemi szabályzatok); a PDF-készítéshez korábban ajánlott web tool helyett a kiadások zipje. A korábbi változások részletei az egyes commitoknál találhatók.*
+*Utolsó frissítés: 2026. december 12. — Új szabály: a Projektmenedzser specializáció P01–P20 tételei szaktársi hozzájárulásként kerülnek a `Tételek/` mappába, a Claude projektben nem szerkesztjük őket. A korábbi változások részletei az egyes commitoknál találhatók.*
