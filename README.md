@@ -300,4 +300,4 @@ A Projektmenedzser tételsor (P01–P20) Neptun kódjai: GIEAV2MBLF (P01–P05),
 
 A tételek PDF-változata a [Letöltés (PDF)](#letöltés-pdf) szakaszban leírt kiadásokból tölthető le.
 
-*Utolsó frissítés: 2026. december 12. — Két letöltési csomag (Vállalatirányítás: K+V, Projektmenedzser: K+P) verziószám nélküli „latest” linkekkel, új C) tételsor-táblázat a P01–P20 tételekkel. A korábbi változások részletei az egyes commitoknál találhatók.*
+*Utolsó frissítés: 2026. december 12. — Tömörebb PDF-nyomtatási kép: 10 pt-os törzsszöveg, 9 pt-os táblázatok, kisebb margók, és a táblázatok sorhatáron átmehetnek a következő oldalra (K01: 8 → 4 oldal). A korábbi változások részletei az egyes commitoknál találhatók.*
