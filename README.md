@@ -12,12 +12,14 @@
 
 A tételek két csomagban tölthetők le PDF-ként: egy a Vállalatirányítás szakiránynak, egy a Projektmenedzser specializációnak. A PDF-ek bármilyen számítógépen, tableten vagy telefonon elolvashatók. Ehhez nem kell regisztrálni, és nem kell semmilyen programot telepíteni.
 
+| Csomag | Tartalom | Letöltés |
+| --- | --- | --- |
+| **Vállalatirányítás** | K01–K20 + V01–V20 (40 tétel) | [MM_BSC_Zarovizsga-Vallalatiranyitas-pdf.zip](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/latest/download/MM_BSC_Zarovizsga-Vallalatiranyitas-pdf.zip) |
+| **Projektmenedzser** | K01–K20 + P01–P20 (40 tétel) | [MM_BSC_Zarovizsga-Projektmenedzser-pdf.zip](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/latest/download/MM_BSC_Zarovizsga-Projektmenedzser-pdf.zip) |
+
 ### 1. lépés: Töltsd le a fájlt
 
-Kattints a szakirányodnak megfelelő linkre:
-
-- **Vállalatirányítás szakirány:** **[⬇️ Vállalatirányítás csomag letöltése (PDF, zip)](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/latest/download/MM_BSC_Zarovizsga-Vallalatiranyitas-pdf.zip)** — a komplex (K01–K20) és a vállalatirányítási (V01–V20) tételsor, összesen 40 tétel.
-- **Projektmenedzser specializáció:** **[⬇️ Projektmenedzser csomag letöltése (PDF, zip)](https://github.com/denespocsik/MM_BSC_Zarovizsga/releases/latest/download/MM_BSC_Zarovizsga-Projektmenedzser-pdf.zip)** — a komplex (K01–K20) és a projektmenedzser (P01–P20) tételsor, összesen 40 tétel.
+Kattints a szakirányodnak megfelelő linkre
 
 A letöltés magától elindul. Egyetlen fájl érkezik, a neve `MM_BSC_Zarovizsga-Vallalatiranyitas-pdf.zip` vagy `MM_BSC_Zarovizsga-Projektmenedzser-pdf.zip`. Ez egy tömörített (ún. zip) fájl, amelyben a csomag mind a 40 tétele benne van. A link mindig a legfrissebb kiadást tölti le.
 
