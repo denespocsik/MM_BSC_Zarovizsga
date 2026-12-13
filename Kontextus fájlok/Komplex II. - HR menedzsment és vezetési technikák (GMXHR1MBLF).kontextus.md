@@ -1,12 +1,12 @@
 # HR menedzsment és vezetési technikák (GMXHR1MBLF) — Kontextus és tankönyvi referencia
 
-> **A fájl jellege:** Ez a dokumentum a tárgy **teljes körű, tankönyvi mélységű referenciaanyaga**, a **tantárgy belső logikája** szerint strukturálva — a tárgy nevében is megjelenő két tematikai tömb mentén: az **(1.) emberi erőforrás menedzsment (EEM/HRM) funkcióciklusa**, majd a **(2.) vezetés és vezetési technikák (leadership)**, végül a **(3.) szervezeti kultúra és a vezetés kapcsolata**. A felépítés szándékosan **nem** a K8–K13 tételhatárokat követi. A vizsgafókusz megőrzése érdekében minden fejezet jelzi a kapcsolódó K-tételt (» Kapcsolódó tétel: Kxx), a **referencia felépítése** szakaszban pedig megtalálható a teljes **tétel → fejezet megfeleltető index**.
+> **A fájl jellege:** Ez a dokumentum a tárgy **teljes körű, tankönyvi mélységű referenciaanyaga**, a **tantárgy belső logikája** szerint strukturálva — a tárgy nevében is megjelenő két tematikai tömb mentén: az **(1.) emberi erőforrás menedzsment (EEM/HRM) funkcióciklusa**, majd a **(2.) vezetés és vezetési technikák (leadership)**, végül a **(3.) szervezeti kultúra és a vezetés kapcsolata**; a **(4.)** fejezet a kötelező tankönyv (Bakacsi et al., 2006) fejezetenkénti, oldalszámos kivonata. A felépítés szándékosan **nem** a K8–K13 tételhatárokat követi. A vizsgafókusz megőrzése érdekében minden fejezet jelzi a kapcsolódó K-tételt (» Kapcsolódó tétel: Kxx), a **referencia felépítése** szakaszban pedig megtalálható a teljes **tétel → fejezet megfeleltető index**.
 >
 > **Hivatkozási stílus:** APA 7 (szövegközi „(Szerző, év)" + záró *Felhasznált irodalom*). A klasszikus elsődleges modelleknél az **eredeti megjelenés évét** adjuk meg. Ahol az előadásanyag és a lektorált szakirodalom **eltér** (pl. Likert modelljének elnevezése, a Maccoby-tipológia magyar fordításai, Katz évszáma), azt külön jelezzük (lásd a *Forrásütközések és pontosítások* szakaszt), nem simítjuk el.
 
 **Oktató / tantárgyfelelős:** Prof. Dr. habil. Karácsony Péter, PhD. (Óbudai Egyetem, Keleti Károly Gazdasági Kar, Módszertani és Menedzsment Intézet)
 **Tételek:** K8–K13 (komplex gazdasági tételsor)
-**Utolsó frissítés:** 2026-06-03
+**Utolsó frissítés:** 2026-12-13 — a kötelező tankönyv (Bakacsi et al., 2006) feldolgozása: új 4. fejezet, kereszthivatkozások, forrástábla és forrásütközés (7.) kiegészítve
 
 ---
 
@@ -107,6 +107,12 @@ A **bővítések** (a tételsorban csak érintőlegesen szereplő, de a tárgy n
 | **Szervezeti kultúra és a vezetés kapcsolata** (diák, Aizenpreisz O. – Pócsik D.) | Kultúra fogalma, Daft jéghegy-modell, kultúra hatása a dolgozókra, vezető szerepe a kultúraformálásban, Leadership Shadow, HR szerepe. |
 | **Pócsik Dénes (2024): Fidel Castro — vezetői elemzés** (beadandó) | A K11 elméletek alkalmazásának szemléltetése (McClelland, McGregor, Maccoby, Tannenbaum–Schmidt, Vroom–Yetton, Hersey–Blanchard). |
 
+### Kötelező tankönyv (helyi PDF, 2026-12-13-tól)
+
+| Forrás | Tartalom |
+|---|---|
+| **Bakacsi et al. (2006): *Stratégiai emberi erőforrás menedzsment*** (Akadémiai Kiadó, változatlan utánnyomás; © 1999) — a syllabus 2. kötelező műve | 8 fejezet, 364 oldal (könyvoldal = PDF-oldal − 2). SEEM-fogalom és -modell, HR-stratégiai választások, EE-tervezés (K8–K9); munkakörelemzés és kompetenciák (K9–K10); erőforrás-áramlás, belső vagy külső felvétel, értékelő központ (K9–K10); teljesítményértékelés és teljesítménymenedzsment (K13); vezetési paradigmák (K11); kultúra és HR-rendszerek (K12). Részletesen: **4. fejezet**. |
+
 ### Tudományos cikkek
 
 - **Szabó T. – Molnár E. (2022):** *A szervezeti kultúra és a vezetés kapcsolata.* Gradus, 9(1). DOI: 10.47833/2022.1.ECO.002 — kultúradefiníciók (Deal–Kennedy, Handy, Buchowicz, Schein), Handy-tipológia, Daft jéghegy-modell, leadership-elméletek fejlődése, Schein 6+6 mechanizmusa, Trice–Beyer kultúravezetői típusok, OCAI-kutatás (Cameron–Quinn nyomán, N=70, állami szervezetek).
@@ -139,6 +145,7 @@ flowchart LR
 
 ## 1.1 — HRM fogalma, célja, emberi és intellektuális tőke
 » Kapcsolódó tétel: **K8**
+» Kötelező tankönyv: 4.2 (fejlődési lépcsők, funkcionális szakterületek, öt SEEM-rendszer).
 
 **Definíció.** Az emberi erőforrás menedzsment (EEM, angolul *Human Resource Management*, HRM) az a szervezeti funkció, amely az embereket — mint a szervezet legértékesebb erőforrásait — tervezi, szervezi, irányítja és fejleszti a szervezeti célok elérése érdekében. Armstrong és Taylor (2014) meghatározása szerint a HRM *„stratégiai, integrált és koherens megközelítés a szervezet legtöbbet érő vagyonának — az embereknek — a foglalkoztatására, fejlesztésére és jóllétének biztosítására"*. A `LEV_2` gyakorlatorientált definíciója szerint a HR az a funkció, amely a szervezeten belül kezeli az embereket, és iránymutatást ad a munkaerő-ellátás, kompenzáció, juttatások, képzés-fejlesztés, teljesítményértékelés, munkaegészség és -biztonság, munkaügyi kapcsolatok, valamint a munkavállalói elkötelezettség és jóllét területén.
 
@@ -161,6 +168,7 @@ flowchart LR
 
 ## 1.2 — HR-stratégia: best practice vs. best fit
 » Kapcsolódó tétel: **K8**
+» Kötelező tankönyv: 4.2 (SEEM-definíció, modell, stratégiatípusok, stratégiai választások, eredményterületek). A best practice / best fit, Pfeffer és Ulrich tartalma nem a megengedett forrásokból való; a tételben a 4.2 alapján dolgozunk.
 
 A *HR-stratégia* a szervezeti stratégiából levezetett, hosszú távú terv arra, hogyan kezeli a szervezet az emberi erőforrásait. Két alapvető megközelítés áll szemben:
 
@@ -173,6 +181,7 @@ A *HR-stratégia* a szervezeti stratégiából levezetett, hosszú távú terv a
 
 ## 1.3 — Munkaerő-tervezés és munkakörelemzés
 » Kapcsolódó tétel: **K9**
+» Kötelező tankönyv: 4.2 (EE-tervezés folyamata) és 4.3 (munkakörelemzés, leírás, specifikáció).
 
 **Munkaerő-tervezés (workforce planning).** Célja, hogy a szervezetnek a megfelelő időben, a megfelelő helyen, a megfelelő számú és kompetenciájú munkavállaló álljon rendelkezésre. Négy lépés: (1) a jelenlegi állomány felmérése; (2) a jövőbeli kereslet előrejelzése a szervezeti stratégia alapján; (3) a kereslet–kínálat rés (gap) azonosítása; (4) cselekvési terv a hiány vagy felesleg kezelésére (felvétel, képzés, átcsoportosítás, létszámleépítés).
 
@@ -189,6 +198,7 @@ A *HR-stratégia* a szervezeti stratégiából levezetett, hosszú távú terv a
 
 ## 1.4 — Toborzás
 » Kapcsolódó tétel: **K9**
+» Kötelező tankönyv: 4.4 (make or buy, áramlási modellek, csatornák munkaerőhiány esetén).
 
 A toborzás (recruitment) célja megfelelő számú, alkalmas jelölt **vonzása** a betöltendő pozícióra.
 
@@ -203,6 +213,7 @@ Dessler (2020) keretrendszere szerint a csatorna megválasztása a munkakör jel
 
 ## 1.5 — Kiválasztás: a kiválasztási tölcsér és módszerei
 » Kapcsolódó tétel: **K10**
+» Kötelező tankönyv: 4.3 (kompetenciák a kiválasztásban) és 4.4 (új felvételi gyakorlat, értékelő központ).
 
 A kiválasztás (selection) a jelöltállományból a legalkalmasabb személy **azonosítása**. Logikája a *kiválasztási tölcsér*: minden lépés szűkíti a jelölteket, miközben a módszerek prediktív validitása és a megszerzett információ pontossága nő.
 
@@ -248,6 +259,7 @@ flowchart TB
 
 ## 1.7 — Teljesítménymenedzsment és értékelés
 » Kapcsolódó tétel: **K13**
+» Kötelező tankönyv: 4.5 (TÉ-rendszer, kilenc dimenzió, értékelők, skálák, a TM nyolc fázisa, értékelési hibák).
 
 A teljesítménymenedzsment (performance management) **nem** egyetlen éves értékelési esemény, hanem folyamatos ciklus.
 
@@ -377,6 +389,7 @@ A hierarchiában felfelé a technikai készség súlya csökken, a konceptuális
 
 ## 2.2 — Klasszikus vezetéselméletek
 » Kapcsolódó tétel: **K11**
+» Kötelező tankönyv: 4.1 (múlt, jelen és jövő paradigma: vezetési stílus és teljesítményképlet).
 
 A `LEV_5` négy nagy elméletcsaládot különít el. **Áttekintő mátrix:**
 
@@ -485,6 +498,7 @@ A `Vázlat.docx` vezetői kompetencialistája (delegálás, motiválás, dönté
 
 # 3. Szervezeti kultúra és a vezetés kapcsolata
 » Kapcsolódó tétel: **K12**
+» Kötelező tankönyv: 4.1 (értékvezérelt vezetés), 4.4 (áramlás és kultúra), 4.5 (értékelés és kultúra), 4.6 (8.8: követett és vallott értékek).
 
 **Definíció.** A szervezeti kultúra a szervezet tagjai által osztott alapfeltevések, értékek, normák és magatartásformák összessége, amelyet a csoport a külső alkalmazkodás és a belső integráció problémáinak megoldása során tanult, és amelyet érvényesnek tekint, ezért átad az új tagoknak (Schein, 1985).
 
@@ -511,6 +525,106 @@ A `Vázlat.docx` vezetői kompetencialistája (delegálás, motiválás, dönté
 
 ---
 
+# 4. Kötelező tankönyv: Bakacsi et al. (2006) — fejezetenkénti feldolgozás
+» Kapcsolódó tételek: **K8–K13** (a tételekben a fő megengedett forrás a LEV-előadások mellett)
+
+> **Forrás:** Bakacsi Gy., Bokor A., Császár Cs., Gelei A., Kováts K. & Takács S. (2006). *Stratégiai emberi erőforrás menedzsment.* Akadémiai Kiadó, Budapest. Változatlan utánnyomás; © 1999. Fájl: `Források/HR menedzsment és vezetési technikák (GMXHR1MBLF)/Bakacsi-Bokor-Császár-Gelei-Kováts-Takács - Stratégiai emberi erőforrás menedzsment (2006).pdf` (364 oldal, OCR-rel kereshető; **könyvoldal = PDF-oldal − 2**).
+>
+> **Hivatkozás a tételekben (Dénes döntése, 2026-12-13):** `(Bakacsi et al., 2006, NN. o.)`. Az irodalomjegyzékben: *(változatlan utánnyomás) … Akadémiai Kiadó. (Eredeti mű megjelent 1999)*. A könyv által idézett külső szerzők (pl. Pfeffer, Ulrich, Lengnick-Hall, Child, Armstrong–Baron) **nem** kerülnek be „idézi” formában a tételekbe, csak a könyv saját állításai.
+>
+> **Fejezetszerzők:** 1. Bakacsi Gyula; 2. Bokor Attila (2.6.1: Kováts Klaudia); 3. Gelei András (3.7: Császár Csaba); 4. Kováts Klaudia; 5. Takács Sándor; 6. Bokor Attila; 7. Császár Csaba (7.4.1, 7.4.2, 7.4.4: Bokor Attila); 8. Bakacsi Gyula és Gelei András. A tételek az egész művet hivatkozzák.
+>
+> **Feldolgozási mélység (Dénes döntése):** az 1–5. fejezet és a 8.8 részletesen; a 6–8. fejezet csak tartalomjegyzék-szinten, mert a K8–K13-hoz csak érintőlegesen kapcsolódik.
+
+## 4.1 — Kihívások az ezredfordulón (1. fejezet, 17–41. o.)
+» K11 (a vezetési stílus és a teljesítmény), K12 (értékvezérelt vezetés), K8 („miért stratégiai”)
+
+- **Miért stratégiai az EEM?** (17. o.) Az emberi erőforrás egyre inkább kitüntetett erőforrás; HR-rendszerek nélkül az üzleti stratégia nem valósítható meg; a HR-vezetőnek felsővezetői szemlélet kell. A SEEM egyetlen érvényes sikerkritériuma az, mennyire járul hozzá az üzleti stratégia megvalósításához.
+- **Három paradigma** (múlt, jelen, jövő), három dimenzió mentén: környezet, munkavállalói érettség (motiváció, felkészültség, felelősségvállalás), valamint szervezeti és vezetési modell (18–19. o.).
+
+| | Múlt („rendszer”, 19–21. o.) | Jelen („participáció”, 28–31. o.) | Jövő („empowerment”, 21–28. o.) |
+|---|---|---|---|
+| Környezet | stabil, előrejelezhető, árverseny | komplex, változó, globális | turbulens, idő- és tudásverseny, a minőséget a vevő definiálja |
+| Munkavállaló | alacsony érettség, alacsonyabb rendű, külső motiváció; Hersey–Blanchard É1–É2 | képzett, de elismerés-, státusz- és hatalommotivált; É3 | magasan képzett, önmegvalósító, belső motiváció; É4 |
+| Vezetés | menedzser típusú, autokratikus–paternalista, diktáló/eladó, feladatorientált; X-emberkép | participatív–részvételi, MbO (MEV), üzletkötő (tranzakciós) leadership | átalakító, értékvezérelt (value based) leadership, coaching; delegálás → empowerment; Y-emberkép |
+| Kontroll, tanulás | magatartáskontroll, egyhurkos tanulás | teljesítmény-, főleg pénzügyi kontroll | teljesítménykontroll, kéthurkos tanulás, tanuló szervezet |
+| Teljesítményképlet | specializáció + szabályozottság | delegálás + pénzügyi kontroll | tudás (információ) + felhatalmazás |
+
+- **Empowerment** (26. o.): olyan koordinációs és kontrollrendszer, amelyben a több vagy jobb információval rendelkező, alacsonyabb szintű beosztottak döntési és cselekvési szabadságot kapnak. Több a részvételnél, mert a végrehajtáshoz szükséges erőforrásokat is átadja; akkor eredményes, ha jutalom és fejlesztés társul hozzá.
+- **Értékvezérelt vezetés** (25. o.): a leadership központi eleme egy olyan kultúra kialakítása és elfogadtatása, amely a magatartást nem közvetlen kontrollal, hanem közös értékekkel vezérli.
+- **A jövő paradigma teljesítménymenedzsmentjének négy pillére** (28. o.): lebontott teljesítménycélok és kontrolljuk; a sikeres magatartást tükröző kompetenciák kiválasztása és fejlesztése; értékek és kultúra; tanuló szervezet.
+- **A jelen paradigma csapdája** (29–30. o.): a munkavállaló csak a döntésbe való bevonásért cserébe vállal felelősséget; ha a részvétel elmarad, a kezdeményezés „elolvad” (az ún. outsider-hatás).
+- **Magyarország** (31–37. o.): a 90-es évek magyar szervezetei a „jelen” paradigmában vannak: státusztudatos társadalom, participáció, divizionális struktúra, céllebontás, pénzügyi kontroll; motivációs szakadék a felső és az alsó szintek között.
+
+## 4.2 — Stratégiai emberi erőforrás menedzsment (2. fejezet, 43–80. o.)
+» **K8** (R3–R4), K9 (tervezés), K13 (TM mint SEEM-rendszer)
+
+- **Fejlődési lépcsők** (43–48. o.): személyzeti adminisztráció → személyzeti menedzsment (önálló szakterületek, elkülönülten) → EEM (a munkaerő erőforrás, nem csak költség; integrált rendszerek, üzleti szemlélet) → SEEM (a 80-as évek végétől).
+- **A funkcionális HR szakterületei** (45. o.): HR-tervezés, toborzás, kiválasztás, munkakörelemzés és -tervezés, munkakör-értékelés, teljesítményértékelés, kompenzáció, képzés-fejlesztés, karriermenedzsment, szervezeti kommunikáció, HR-információs rendszerek, munkaügyi kapcsolatok, elbocsátások és leépítések.
+- **A SEEM három megkülönböztető jegye** (47–48. o.): (1) felsővezetői nézőpont; (2) a HR a versenyképesség kritikus tényezője, proaktív szemlélettel; (3) integráló („interlink”) szerep belül és kívül. A HR-vezetőnek üzleti, változásvezetési és szakmai HR-kompetencia kell.
+- **SEEM-definíció** (48. o.): a környezeti és munkavállalói kihívások megértésére épülő, azokat előretekintően befolyásolni kívánó HR-folyamatok és -rendszerek integrált tervezése, működtetése, értékelése és fejlesztése, amely a vállalati stratégiát, a versenyelőny megteremtését és megtartását támogatja.
+- **Öt fő SEEM-rendszer** (49–50. o.): munkavégzési rendszerek; emberi erőforrás-áramlás; teljesítménymenedzsment (a fókusz a jövőbeli teljesítményen és a fejlesztésen van); kompenzáció és javadalmazás; emberierőforrás-fejlesztés. Ezek a könyv 3–7. fejezetei.
+- **A SEEM modellje** (51–52. o., 2.1. ábra): kétirányú kapcsolat (a) a környezeti kihívások és a vállalat alapvető versenyképessége, (b) a szervezeti stratégia és a HR-tevékenységek között. Kimenetek: költséghatékonyság, kultúra, szervezeti tanulás, elkötelezettség, kompetenciakészlet, bizalom, egyéni és szervezeti szinten egyaránt.
+- **Környezeti válaszok és versenyelőny** (52–68. o., csak átfutva): globalizáció, technológia, munkaerőpiac, szabályozás, versenytársak, új szervezeti formák, az érintettek érdekeinek egyensúlya. Az EE mint a hosszú távú versenyképesség kulcsa; intenzív HR-t igényel a tudásintenzív iparág, a multinacionális működés, a felvásárlás és az egyesülés (67–68. o.).
+- **EE-tervezés** (69–71. o., 2.2. ábra): célja annak meghatározása, milyen munkakörökre és kompetenciákra lesz szükség, és ezek biztosításának megtervezése. Hatnak rá *külső erők* és *belső tényezők*. Folyamata: (1) EE-célok; (2) a külső és belső feltételek vizsgálata; (3) a kereslet és a belső–külső kínálat előrejelzése és mérlege (objektív vagy szubjektív módszerekkel); (4) akcióterv (költség–haszon, megvalósíthatóság, következmények; vállalati és egyéni szinten); (5) kontroll és értékelés. Stratégiai (hosszú távú, elemző) és operatív (részletes kereslet–kínálat) szintje van. **A SEEM szerint a HR nem utólag illeszkedik az üzleti stratégiához, hanem annak kialakításának része** (70. o.). Az üzleti és a HR-tervezés kapcsolódását a 2.3. ábra mutatja (72. o.).
+- **HR-stratégiatípusok** (72–73. o., 2.4. ábra: növekedési várakozás × az erőforrások illeszkedése): *terjeszkedés* (magas–illeszkedik), *fejlesztés* (magas–nem illeszkedik), *termelékenység* (alacsony–illeszkedik), *fordulat* (alacsony–nem illeszkedik).
+- **Általános stratégiai választások** (74–75. o.): „make or buy”; munkakör vagy egyén; egyén vagy csoport; teljesítmény (output) vagy kompetencia. Nincs univerzális válasz, a lényeg a rendszerek közötti következetesség.
+- **Stratégiák a munkaerő jellemzői szerint** (75–77. o., 2.5. ábra: egyediség × értékesség): *belső fejlesztés* (egyedi és értékes, „core” munkaerő), *felvásárlás* (értékes, de a piacon elérhető), *szerződés* (sem nem egyedi, sem nem kiemelten értékes: ideiglenes munka, kölcsönzés), *szövetség* (egyedi, de az adott cégnek nem stratégiai, pl. vállalati jogász, alapkutató).
+- **A SEEM eredményterületei** (77–78. o.): elkötelezettség, költséghatékonyság, kompetenciák, a szervezeti és egyéni célok illeszkedése, szervezeti kultúra, szervezeti tanulás, szervezeti bizalom. A pusztán pénzben kifejezett megtérülést a szerzők nem tartják jó szemléletnek; közvetlen visszajelzést ad viszont a fluktuáció, a hiányzás, a kilépési interjú és az elégedettségi felmérés.
+
+## 4.3 — Munkavégzési rendszerek: munkakörelemzés és kompetenciák (3. fejezet, 81–147. o.)
+» K9 (munkakörelemzés), K10 (specifikáció, kompetenciák a kiválasztásban), K13 (kompetenciák a TM-ben)
+
+- **Munkakörelemzés** (101–102. o.): az a folyamat, amely feltárja a munkakör tartalmát (cél, funkció, feladatok, hatáskör, felelősség), kapcsolatrendszerét és a sikeres ellátáshoz szükséges kompetenciákat.
+- **Munkaköri leírás** (102–103. o.): megnevezés, szervezeti hely, közvetlen felettes, cél, feladatkör, felelősség, és további elemek (munkakapcsolatok, beosztottak, kihívások, sikermutatók, munkaidő stb.); a felek kézjegye a kölcsönös elfogadást jelzi.
+- **Munkakör-specifikáció** (más néven munkakörprofil vagy személyspecifikáció) (103. o.): a sikeres betöltéshez szükséges tapasztalat, képesség, készség, ismeret, egyre inkább kompetencia és kompetenciaszint; általában minimumszint. A munkaköri leírásból következik, és a toborzás és a kiválasztás fő támasza.
+- **A munkakörelemzés felhasználása** (104. o.): munkakörtervezés; toborzás és kiválasztás (az álláshirdetés a leírásra épül, a toborzási terv az előrejelzésre); karrier; képzés; teljesítményértékelés; munkakör-értékelés és kompenzáció.
+- **A munkakörelemzés folyamata** (104–105. o.): cél; az elemzők kijelölése (munkakörelemző bizottság); a struktúra és a folyamatok vizsgálata; a munkakörök kiválasztása; háttérvizsgálat (etalon munkakörök); módszerválasztás (megfigyelés, munkanapfelvétel, interjú, kérdőív, munkanapló, szerepelemzés); felhasználás és frissítés. Sikerességének feltétele a kommunikáció, a bevonás és a vezetői elkötelezettség (106. o.).
+- **Kompetencia** (110–111. o.): azok az alapvető személyes tulajdonságok, amelyek miatt valaki adott munkakörben, előre meghatározott és magatartás alapján értékelhető kritériumok szerint jó vagy kiváló teljesítményt nyújt. Előzménye, hogy a tesztek túlhangsúlyozták a tudást, és ez beválási hibákat okozott. A kompetenciarendszerek típusait és modelljeit (Spencer és társai, Quinn és társai) a 112–118. o. tárgyalja; az egyedi modellek érvényességét ellenőrizni kell (118. o.).
+- **A kompetenciák alkalmazásai** (118–119. o.): (1) munkakörtervezés és kiválasztás: előrejelzés, részletes, mérési skálákkal ellátott kompetenciák, a „kompetenciapotenciál” tesztekkel és értékelő központtal való mérése; (2) teljesítménymenedzsment: évenkénti értékelés a vezető és a beosztott között, fejlesztési célokkal; az eredmény mellett az elérés módját is értékelik; (3) fejlesztés: a stratégiához kötött fejlesztési igények.
+- *Csak tartalomjegyzék-szinten:* munkavégzési rendszer fogalma és eldöntendő kérdései (82–99. o.), egyénalapú megközelítés (119. o.), taylorizmus, munkakörbővítés, rotáció, munkakör-gazdagítás, empowerment, autonóm csoportok, BPR, alternatív munkaidő-rendszerek (3.9–3.11 alfejezet, 121. o.-tól).
+
+## 4.4 — Az emberi erőforrás-áramlás (4. fejezet, 149–181. o.)
+» **K9** (belső–külső forrás, csatornák), **K10** (felvétel, ÉK), K12 (áramlás és kultúra)
+
+- **Fogalom** (150. o.): az emberi erőforrás felvétele, új pozícióba helyezése és kiáramlása; alrendszerei a felvétel, a karriermenedzsment (áthelyezés, előléptetés, visszaminősítés) és a kiáramlás. Kettős feladata: stratégiai szinten a versenyelőny támogatása, operatív szinten a legalkalmasabb emberek biztosítása minden egységnek (150–151. o.). Választásakor a társadalmi, a szervezeti és az egyéni nézőpontot is mérlegelni kell.
+- **Négy alapmodell** (151–154. o.): *élethosszig tartó alkalmazás* (felvétel csak alulra, szenioritás; japán nagyvállalatok, közigazgatás); *„fel vagy ki”* (felvétel csak alulra, aki nem lép előre, távozik; könyvvizsgáló és tanácsadó cégek, ügyvédi irodák, egyetemek); *„be vagy ki”* (felvétel bármely szintre, csak a teljesítmény számít); *vegyes*. A modellek hatása a kultúrára (magas fluktuáció mellett nehéz erős kultúrát építeni; a vezetők előléptetéssel alakítják a kultúrát, 154. o.), a tanulásra, az elkötelezettségre és a kompetenciákra.
+- **„Felvenni és/vagy fejleszteni?”** (155–156. o.): a make or buy dilemma HR-változata; átváltás van a felvételi és a karrierrendszer között. A karriermenedzsment általában erősebben támogatja a versenyképességet.
+- **Karrier** (156–158. o.): karrierút, vertikális (szakmai) és horizontális (szakmaközi) irány, az előmenetel gyorsasága. A túl gyors előmenetel a kompetenciát meghaladó pozícióba juttathat.
+- **Kiáramlás** (159. o.): biztonság vagy költségcsökkentés; alternatívák: élethosszig tartó foglalkoztatás (mindenkinek vagy egy kulcscsoportnak), oldalirányú mobilitás, karriermegújítás, korengedményes nyugdíj. A létszámleépítések gyakorlata: 4.3.3 alfejezet (csak átfutva).
+- **Felvétel és versenystratégia** (160–161. o.): innovációs (kreatív, bizonytalanságtűrő munkatársak; gyakori első- és másodfajú hiba, erős fejlesztés kell), minőségközpontú (megbízható, kiszámítható viselkedés, magas beválás) és költségminimalizáló stratégia (költséghatékony felvétel, a fejlesztés háttérbe szorul). **Munkaerőhiány esetén** a külső feltételeket felsőoktatási együttműködéssel (gyakornokság, szakdolgozat, karrieriroda, állásbörze), saját képzési intézménnyel és nyári munkával, a belsőket a vonzerő növelésével (biztonság, kompenzáció, kapcsolatok, kihívás, fejlődés) lehet alakítani.
+- **Új felvételi gyakorlat** (167–168. o.): az illeszkedés a kultúrához is szempont. Három pillére: (1) a munkakör és tágabb környezete (munkakör-értékelés, kérdőív, feladatleltár, kritikus események); (2) az ideális jelölt (a személyiség is számít); (3) az illeszkedés vizsgálata (hosszú, többszörös szűrés; példa a Sun Microsystems). Drágább, de javítja az elkötelezettséget, csökkenti a fluktuációt és erősíti a kultúrát.
+- **Kompetenciamodell a felvételben** (168–169. o.): a nehezen fejleszthető, magatartási jellegű kompetenciákat a kiválasztáskor kell szigorúan érvényesíteni; a lépések: kompetenciaelemzés, kompetencia-audit, a kompetenciaolló (különbség) feltárása és áthidalása.
+- **Értékelő központ (ÉK, Assessment Center)** (169–172. o.): eredete (német, majd amerikai katonai kiválasztás; az AT&T 1956-tól); fogalma (több megfigyelő, előre meghatározott követelmények, összetett eljárás); párja a fejlesztő központ (FK/DC); felépítése (két nap, kb. 8 résztvevő, 4 értékelő; kompetenciánként legalább két gyakorlat; szerepjáték, esettanulmány, vezető nélküli csoport, teszt, menedzsmentjáték, irattárca-gyakorlat, társértékelés, tényfeltáró és elemző-előadó gyakorlat); előnyei (sokrétű, csoportos értékelés, igazságosnak észlelt, megbízható előrejelzés, önfejlesztés); gyengeségei (drága; a jelöltek manipulálhatják; csoportdinamikai torzítás: többség, tekintély, illetékesség, véleményvezérek; a döntés tartalmát nem méri); hálózatos ÉK (172. o.).
+- *Csak tartalomjegyzék-szinten:* a karriermenedzsment tendenciái (172. o.-tól), az EEÁ sikerességének mérése (eredményesség, hatékonyság, benchmarking; 4.5 alfejezet).
+
+## 4.5 — A teljesítményértékelési rendszer (5. fejezet, 181–238. o.)
+» **K13** (R1–R3)
+
+- **TÉ-rendszer** (181. o.): a szervezeti teljesítményhez való egyéni, csoportos és egységszintű hozzájárulás tervezésére, mérésére és értékelésére vonatkozó HR-politikák, irányelvek, módszerek, technikák és gyakorlat. *Története* (182–183. o.): a személyiségjegyektől és a kötetlen értékeléstől a magatartási és eredményalapú módszerek felé, a felhasználási célok bővülésével.
+- **Teljesítmény, siker, kontroll** (183–186. o.): a teljesítményt a szervezeti sikerből kell lebontani; 16 szervezeti sikerkritérium (5.1. táblázat). Négy kontrolltípus: személyes (központosított), bürokratikus, eredmény- és kulturális kontroll.
+- **Két szerep** (186. o.): a stratégia közvetítése és számonkérése (integráció a bérezésen keresztül) vagy az alkalmazkodás eszköze (kulturális kontroll, kapcsolat a kiválasztással, a karrierrel és a fejlesztéssel). Hosszú távon az utóbbi ad versenyelőnyt. Az értékelés a kultúra fenntartásának vagy megváltoztatásának eszköze (187. o.).
+- **Felhasználási célok** (187–188. o., 5.2. táblázat): egyének összehasonlítása (értékelési célok), egyéni információ (fejlesztési célok), rendszerkarbantartás, dokumentáció. A jogilag védhető rendszer hat ismérve (188. o.); az eljárás igazságossága (189. o.).
+- **Kognitív megközelítés** (189–193. o.): az értékítélet (magánoldal) és a hivatalos minősítés (nyilvános oldal) különbsége; az elnéző értékelés és az infláció okai; a deflálás okai.
+- **A szereplők céljai** (193–197. o.): az értékelő céljai (feladat, személyközi, egységszintű, belső; a külső–belső kör elmélete), az értékelt céljai, nyilvános és magáncélok (5.3. táblázat); a „segítő” és a „bíró” szerep ütközése.
+- **A rendszer kilenc dimenziója** (198. o., 5.4. táblázat). *Célok* (198–199. o.): iteratív célmeghatározás, inkább működőképes rendszer, mint tökéletes. *Mit mérünk* (199–201. o.): magatartási vagy eredménysztenderd; MbO (előnyök, kritikák); Balanced Scorecard; szerepösszetevők; potenciálértékelés. *A mérés szintje* (201–202. o.): egyén, csoport vagy egység; társas lógás. *A megfigyelés módja* (203–204. o.).
+- **Ki értékel** (204–208. o.): beosztottak (névtelenség), önértékelés (pozitívabb; önmagunkkal szembeni elfogultság), munkatársak, a vezető főnöke (ellenjegyzés), az eltérő források kezelése, 360 fokos visszajelzés.
+- **Hogyan értékelünk** (208–212. o.): skálák (grafikus, BARS, kényszerített választásos – FCRS, vegyes sztenderdek – MSRS, viselkedésmegfigyelő – BOS); egymáshoz vagy sztenderdhez viszonyítás (inkább sztenderdhez); a sztenderdek megtérülési potenciál modellje; külső és internalizált sztenderdek.
+- **Kapcsolat más rendszerekkel** (212–215. o., csak átfutva): üzleti tervezés, információs rendszer, kompenzáció és munkakör-értékelés, munkaerő-áramlás; kommunikációs szabályok; a rendszer értékelése.
+- **Teljesítménymenedzsment** (216–220. o.): a hagyományos értékelés kritikái (a vezetők kerülik a negatív visszajelzést, nincs képzés; bürokratikus rituálé; a fizetéshez kötés inflációt okoz; a TQM kritikája); a TM a TÉ és az MbO továbbfejlesztése (5.6. táblázat); működési jellemzői, céljai és két alapfeltevése (218–219. o.); **nyolc fázisa** a hozzájuk tartozó vezetői készségekkel (5.5. ábra): sztenderdek → elvárások kommunikálása → tervezés → nyomon követés → értékelés → visszajelzés → személyzeti döntések → fejlesztés.
+- **Magyar helyzetkép** (221–228. o., csak átfutva): örökölt minták; út a magatartási kontrolltól a teljesítménykontroll felé; a sztenderdek körüli konfliktus és a teljesítmény-visszatartás.
+- **A vezető szerepe** (228–233. o.): az értékelő interjú típusai (fizetési, potenciál- és teljesítményértékelés; ezen belül elfogadtató, figyelemfelhívó és problémamegoldó), az interjú alapelvei (5.8. táblázat), a nyomon követés feladatai (MOL- és MATÁV-példa); a kényszerített eloszlás; **értékelési hibák** (5.11. táblázat): én-mérce, első benyomás, halo, középponti vonzás, attribúciós hibák, kontraszt, csúcsteljesítmény, „hozzám hasonló”, szimpátia és ellenszenv, eltérő értékelői sztenderdek.
+
+## 4.6 — A 6–8. fejezet (tartalomjegyzék-szinten)
+» K8 (funkciók), K12 (8.8), K13 (kompenzáció és fejlesztés kapcsolata)
+
+- **6. Kompenzációs és javadalmazási rendszerek** (239–282. o.): fogalmak; a javadalmazás céljai és motivációelméleti háttere; stratégiai kérdések (kompenzációs filozófia, belső és külső méltányosság, munkakörre vagy egyénre épülő rendszer, ösztönzés, egyéni vagy csoportszint, titkosság, centralizáció); technikai kérdések (munkakör-értékelés, bérfelmérés, fizetési kategóriák, kompetenciaalapú bérezés, juttatások).
+- **7. Fejlesztés** (283–306. o.): stratégiai választások; kapcsolat az áramlással és az értékeléssel; felnőttképzés; vezetőfejlesztés; a fejlesztés folyamata (szükségletfelmérés: szervezet-, munka- és egyénelemzés; tervezés; on-the-job és off-the-job eszközök, tréningek; utókövetés és hatásmérés).
+- **8. Szervezeti tanulás és tanuló szervezet** (307–346. o.): tudás és információ; a szervezeti tanulás folyamata (tudásteremtés, elterjesztés, szervezeti memória és felejtés); egy- és kéthurkos tanulás; a tanuló szervezet öt alapelve és építésének modellje.
+  - **8.8 — SEEM és tanuló szervezet** (333–336. o.), részletesen feldolgozva, » **K12**: a tanuló szervezet csak stratégiai HR-rel építhető, mert a szervezeti tanulás az egyénekén alapul, és a kultúra döntően befolyásolja. A *8.1. táblázat* a tanulást gátló egyéni, kulturális és szervezeti tényezőket sorolja fel (pl. önelégültség, nyertes–vesztes konfliktusok, a hibák azonnali büntetése, a problémák eltussolása, átpolitizált kultúra), a *8.2. táblázat* a támogatókat (kísérletezés, a hiba mint tanulási lehetőség, bizalom, nyertes–nyertes konfliktusmegoldás, jutalmazó kultúra). **A vezetők mintaadó és kultúraformáló ereje:** a beosztottak a vezetők *követett* értékeiből ítélnek, nem a *vallott* értékeikből (335. o.). A 8.8.2 (336. o.-tól) azt mutatja be, hogyan támogatják az egyes HR-rendszerek a tanulást.
+
+---
+
 ## Forrásütközések és pontosítások
 
 A 4. forráskezelési elv szerint az eltéréseket jelezzük, nem simítjuk el:
@@ -521,6 +635,8 @@ A 4. forráskezelési elv szerint az eltéréseket jelezzük, nem simítjuk el:
 4. **Vroom–Yetton jelölés.** A `LEV_5` A1/A2/K1/K2/Cs jelölést használ; az angol irodalom A1/A2/C1/C2/G — tartalmilag azonos.
 5. **Alderfer közlési helye.** A modell elsődleges forrása: Alderfer (1969), *Organizational Behavior and Human Performance*, 4(2) — nem a „Psychological Review" (utóbbi Maslow 1943-as cikkének helye).
 6. **Pink éve.** Az angol kiadás 2009 (*Drive*), a magyar fordítás (*Motiváció 3.0*, HVG) 2010 — a helyi irodalomjegyzék a 2010-es magyar kiadást adja.
+7. **A Bakacsi-tankönyv kiadása.** A syllabus és a `LEV_1` „KJK KERSZÖV, 2000” kiadást nevez meg; a mappában lévő példány az Akadémiai Kiadó 2006-os változatlan utánnyomása (© 1999). Dénes döntése (2026-12-13): a tételek a ténylegesen használt példányt hivatkozzák, `Bakacsi et al. (2006)` alakban, oldalszámmal; az eredeti megjelenés éve (1999) az irodalomjegyzékben szerepel.
+8. **Munkakör-specifikáció elnevezése.** A tankönyv „munkakör-specifikáció” néven tárgyalja (szinonimái: munkakörprofil, személyspecifikáció, 103. o.); a korábbi tételszövegekben „munkaköri specifikáció” is előfordult. Tartalmilag azonos.
 
 ---
 
@@ -579,7 +695,7 @@ A 4. forráskezelési elv szerint az eltéréseket jelezzük, nem simítjuk el:
 A `LEV_1` és a hivatalos adatlap szerint:
 
 1. Borgulya I.-né, Dobay P., Farkas F., Karoliny M.-né, László Gy., Mohácsi G. & Poór J. (2006). *Emberi erőforrás menedzsment kézikönyv.* CompLex Kiadó, Budapest.
-2. Bakacsi Gy., Bokor A., Császár Cs., Gelei A., Kováts K. & Takács S. (2000). *Stratégiai emberi erőforrás menedzsment.* KJK KERSZÖV, Budapest.
+2. Bakacsi Gy., Bokor A., Császár Cs., Gelei A., Kováts K. & Takács S. (2000). *Stratégiai emberi erőforrás menedzsment.* KJK KERSZÖV, Budapest. — **A mappában elérhető:** az Akadémiai Kiadó 2006-os változatlan utánnyomása (lásd 4. fejezet és 7. forrásütközés).
 3. Milkovich, G. T. & Glueck, F. W. (1995). *Personnel/Human Resource Management: A Diagnostic Approach.* Business Publications Inc., Texas.
 4. Armstrong, M. & Taylor, S. (2016). *Armstrong kézikönyve az emberi erőforrás menedzsment gyakorlatáról.* Kogan Page (magyar kiadás).
 5. Pink, D. H. (2010). *Motiváció 3.0 — Ösztönzés másképp.* HVG Könyvek, Budapest.
@@ -619,7 +735,7 @@ Avolio, B. J., & Gardner, W. L. (2005). Authentic leadership development. *The L
 
 Bakacsi, Gy. (2010). *A szervezeti magatartás alapjai.* Aula Kiadó.
 
-Bakacsi, Gy., Bokor, A., Császár, Cs., Gelei, A., Kováts, K., & Takács, S. (2000). *Stratégiai emberi erőforrás menedzsment.* KJK KERSZÖV.
+Bakacsi, Gy., Bokor, A., Császár, Cs., Gelei, A., Kováts, K., & Takács, S. (2006). *Stratégiai emberi erőforrás menedzsment* (változatlan utánnyomás). Akadémiai Kiadó. (Eredeti mű megjelent 1999)
 
 Bass, B. M. (1985). *Leadership and performance beyond expectations.* Free Press.
 
@@ -715,9 +831,9 @@ Vroom, V. H., & Yetton, P. W. (1973). *Leadership and decision-making.* Universi
 
 | Tétel | Fájl |
 |-------|------|
-| K8 | [K08-GMXHR1MBLF-HRM fogalma, céljai, fő funkciói, HR stratégia.md](../Tételek/K08-GMXHR1MBLF-HRM%20fogalma%2C%20céljai%2C%20fő%20funkciói%2C%20HR%20stratégia.md) |
-| K9 | [K09-GMXHR1MBLF-Munkaerő-tervezés és toborzás.md](../Tételek/K09-GMXHR1MBLF-Munkaerő-tervezés%20és%20toborzás.md) |
-| K10 | [K10-GMXHR1MBLF-Kiválasztási folyamat és módszerek.md](../Tételek/K10-GMXHR1MBLF-Kiválasztási%20folyamat%20és%20módszerek.md) |
-| K11 | [K11-GMXHR1MBLF-Vezetés fogalma és vezetői szerepek.md](../Tételek/K11-GMXHR1MBLF-Vezetés%20fogalma%20és%20vezetői%20szerepek.md) |
-| K12 | [K12-GMXHR1MBLF-Szervezeti kultúra.md](../Tételek/K12-GMXHR1MBLF-Szervezeti%20kultúra.md) |
-| K13 | [K13-GMXHR1MBLF-Teljesítménymenedzsment és értékelés.md](../Tételek/K13-GMXHR1MBLF-Teljesítménymenedzsment%20és%20értékelés.md) |
+| K8 | [K08-GMXHR1MBLF-HRM fogalma, céljai, fő funkciói, HR stratégia.md](../Tételek/K08-GMXHR1MBLF-HRM%20fogalma%2C%20céljai%2C%20fő%20funkciói%2C%20HR%20stratégia.tétel.md) |
+| K9 | [K09-GMXHR1MBLF-Munkaerő-tervezés és toborzás.md](../Tételek/K09-GMXHR1MBLF-Munkaerő-tervezés%20és%20toborzás.tétel.md) |
+| K10 | [K10-GMXHR1MBLF-Kiválasztási folyamat és módszerek.md](../Tételek/K10-GMXHR1MBLF-Kiválasztási%20folyamat%20és%20módszerek.tétel.md) |
+| K11 | [K11-GMXHR1MBLF-Vezetés fogalma és vezetői szerepek.md](../Tételek/K11-GMXHR1MBLF-Vezetés%20fogalma%20és%20vezetői%20szerepek.tétel.md) |
+| K12 | [K12-GMXHR1MBLF-Szervezeti kultúra.md](../Tételek/K12-GMXHR1MBLF-Szervezeti%20kultúra.tétel.md) |
+| K13 | [K13-GMXHR1MBLF-Teljesítménymenedzsment és értékelés.md](../Tételek/K13-GMXHR1MBLF-Teljesítménymenedzsment%20és%20értékelés.tétel.md) |

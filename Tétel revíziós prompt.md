@@ -2,7 +2,8 @@
 
 > **Használat:** Claude Cowork-ben, a `Záróvizsga` mappához kapcsolt munkamenetben másold be az alábbi `---` vonal alatti teljes szöveget, és a `{{TÉTEL}}` helyére írd a tételszámot (pl. `K01`, `K14`, `V16`). **Egy hívás = egy tétel.**
 >
-> Verzió: 1.1 — 2026-10-01 (új: 6. fázis — commit-üzenet javaslat)
+> Verzió: 1.2 — 2026-12-13 (új: 3.4 — a tételelvárást teljesítő tartalom forrás nélkül sem törölhető, csak a hivatkozás)
+> Korábbi: 1.1 — 2026-10-01 (6. fázis — commit-üzenet javaslat)
 
 ---
 
@@ -66,15 +67,27 @@ A megengedett források egyben megfelelnek a projekt „csak akadémiai forráso
 
 Minden más forrás tiltott. Ide tartozik a webes forrás, az olyan szakkönyv vagy cikk, amelyet sem a syllabus, sem a jegyzet nem nevez meg, a szabványok és iparági kézikönyvek (ha nem szerepelnek a tananyagban), valamint a kontextusfájlok saját „Felhasznált irodalom” listáinak külső tételei.
 
-- A tiltott forrásra épülő tartalom és hivatkozás **a tétel szövegéből és irodalomjegyzékéből** kerüljön ki. Ha a tartalom egy megengedett forrásból is alátámasztható, akkor a hivatkozást arra cseréld le, és a tartalom maradhat.
+- A tiltott forrásra mutató **hivatkozás** kerüljön ki **a tétel szövegéből és irodalomjegyzékéből**. Ha a tartalom egy megengedett forrásból is alátámasztható, a hivatkozást cseréld le arra, és a tartalom maradhat. Ha nem támasztható alá, a tartalom sorsáról a 3.4 pont dönt: ha a tétel elvárása, „nem ellenőrzött” jelöléssel marad; ha nem, kikerülhet.
 - **Személyes vagy hallgatói dokumentum nem tananyag**, akkor sem, ha a tárgy mappájában van (pl. önéletrajz, saját beadandó, saját forráslista). Nem hivatkozható. Ha bizonytalan vagy abban, hogy egy fájl tananyag-e, kérdezz.
 
 ### 3.3 Különleges esetek
 
 - **Kontextusfájl:** ez a korábbi munkamenetek összesítése, **nem forrás**. Arra használhatod, hogy gyorsan megtaláld, melyik forrásfájl melyik része releváns. Bármely állítást csak akkor hagyhatsz a tételben, ha azt egy megengedett forrás eredeti szövegében is megtaláltad.
-- **Megnevezett, de a mappában nem elérhető irodalom:** hivatkozható volna, de a tartalmát nem tudod ellenőrizni. Ezért (a) új állítást nem írhatsz be erre a forrásra hivatkozva; (b) ha a tétel már tartalmaz ilyen hivatkozású, a helyi anyagban nem ellenőrizhető állítást, azt tedd fel kérdésként (megtartás jelöléssel, vagy kivétel); (c) ha a műre a tétel témája épül, kerüljön a „Beszerzendő anyagok” táblázatba.
-- **Tartalmi hiány:** ha a „Jeles” mércéhez szükséges, de a megengedett forrásokban csak felületesen szereplő téma hiányzik, **forráson kívüli tartalmat ne írj be**. Jelezd egy „Tartalmi hiány” kérdésben, és ha egy beszerzendő mű pótolná, vedd fel a táblázatba.
+- **Megnevezett, de a mappában nem elérhető irodalom:** hivatkozható volna, de a tartalmát nem tudod ellenőrizni. Ezért (a) új állítást nem írhatsz be erre a forrásra hivatkozva; (b) ha a tétel már tartalmaz ilyen hivatkozású, a helyi anyagban nem ellenőrizhető állítást, és az a tétel elvárása, az a hivatkozással együtt „nem ellenőrzött” jelöléssel marad (3.4). Ha nem tételelvárás, tedd fel kérdésként, hogy jelöléssel marad-e vagy kikerül; (c) ha a műre a tétel témája épül, kerüljön a „Beszerzendő anyagok” táblázatba.
+- **Tartalmi hiány:** ha a „Jeles” mércéhez szükséges, de a megengedett forrásokban csak felületesen szereplő téma hiányzik, **forráson kívüli tartalmat ne írj be** (ez az *új* tartalomra vonatkozik; a tételben már meglévő, elvárást teljesítő tartalomra a 3.4 pont érvényes). Jelezd egy „Tartalmi hiány” kérdésben, és ha egy beszerzendő mű pótolná, vedd fel a táblázatba.
 - **Forrásütközés:** ha két megengedett forrás ellentmond egymásnak (pl. eltérő évszám, definíció vagy lépésszám), ne dönts helyettem. Mutasd be mindkét változatot a lelőhelyükkel, és kérdezz.
+
+### 3.4 A tételelvárás védelme
+
+**Ami a tételben elvárás, azt nem törlöd, akkor sem, ha még nincs rá (megengedett) forrás.** Tételelvárás minden olyan tartalom, amely a hivatalos tételszöveg valamelyik részkérdésére (R1…Rn) válaszol: a kért fogalom definíciója, a kért lépések, modellek, módszerek, típusok, előnyök és hátrányok, a kért összefüggés.
+
+- **Nem megengedett forrásra épülő tételelvárás:** a hivatkozás kikerül a szövegből és az „Irodalom”-ból; a tartalom marad, ezzel a jelöléssel: `*(Nem ellenőrzött, forrás nélkül: …)*` vagy `*(Nem ellenőrzött: … — az eredeti hivatkozás nem megengedett forrás volt, ezért kikerült.)*`
+- **Megnevezett, de nem elérhető irodalomra épülő tételelvárás:** a hivatkozással együtt marad, `*(Nem ellenőrzött: a mű a mappában nem érhető el.)*` jelöléssel, a mű pedig bekerül a „Beszerzendő anyagok” táblázatba.
+- **Forrás nélküli tételelvárás:** jelöléssel marad. Ha egy megengedett forrásban mégis megtalálod, hivatkozással látod el, és a jelölés lekerül.
+- **Ha egy megengedett forrás alátámasztja**, a jelölést levesszük, és a hivatkozást arra cseréljük. Ha a megengedett forrás **mást mond**, az `HIBÁS` állítás: javítandó, nem törlendő.
+- **Nem tételelvárás** (kitérő, egy másik tétel témája, díszítő példa): forrás nélkül vagy tiltott forrással kikerülhet, illetve kereszthivatkozással áthelyezhető a megfelelő tételbe. Forráshű, de nem elvárt tartalom törlése vagy áthelyezése JÓVÁHAGYANDÓ.
+- **Ha bizonytalan vagy**, hogy valami tételelvárás-e, tekintsd annak, és tartsd meg jelöléssel.
+- **Terjedelem:** a rövidítés nem érintheti a tételelvárást. Ha a tétel emiatt hosszabb a mércénél, jelezd, és a nem elvárt részek rövidítésére vagy áthelyezésére tegyél javaslatot.
 
 ## 4. Munkafolyamat
 
@@ -98,9 +111,10 @@ A revízió hat fázisban halad. **Az 1–2. fázis csak olvasás**: ilyenkor eg
 5. **Forrás-audit:** vizsgáld meg a tétel minden hivatkozását és minden lényegi állítását (definíció, szerző + évszám, modell elemei, lépések, számok). Mindegyiket sorold be egy kategóriába:
    - `OK` — a megengedett forrás alátámasztja;
    - `HIBÁS` — a megengedett forrás mást mond (javítandó);
-   - `TILTOTT FORRÁS` — csak nem megengedett forrás támasztja alá (kiveendő vagy átforrásolandó);
-   - `NEM ELLENŐRIZHETŐ` — megnevezett, de nem elérhető irodalomra hivatkozik (kérdés);
-   - `FORRÁS NÉLKÜL` — sehol nem található (kiveendő, vagy ha a tananyagban mégis megvan, hivatkozással ellátandó).
+   - `TILTOTT FORRÁS` — csak nem megengedett forrás támasztja alá (a hivatkozás kiveendő vagy átforrásolandó; a tartalom tételelvárás esetén jelöléssel marad, egyébként kiveendő — 3.4);
+   - `NEM ELLENŐRIZHETŐ` — megnevezett, de nem elérhető irodalomra hivatkozik (tételelvárás esetén jelöléssel marad, egyébként kérdés — 3.4);
+   - `FORRÁS NÉLKÜL` — sehol nem található (tételelvárás esetén jelöléssel marad, egyébként kiveendő; ha a tananyagban mégis megvan, hivatkozással ellátandó — 3.4).
+   Minden nem `OK` állításnál jelöld azt is, hogy **tételelvárás-e** (melyik R-hez tartozik).
 6. **Jeles-mérce ellenőrzése.** A tétel akkor éri el a mércét, ha:
    - minden részkérdésre válaszol;
    - a kulcsfogalmak definíciója a forrás szerinti;
@@ -108,7 +122,7 @@ A revízió hat fázisban halad. **Az 1–2. fázis csak olvasás**: ilyenkor eg
    - a fogalmak közötti összefüggések és a tárgyon belüli kapcsolódások ki vannak bontva;
    - ahol a tananyag ad, ott van példa, illetve kritika vagy korlát;
    - a felépítés logikus: bevezetés, kifejtés, szintézis.
-7. **Terjedelem.** A törzsszövegnek 10–15 perc szóbeli felelethez kell illeszkednie. Irányérték: kb. **1100–1900 szó**, amibe nem számít bele a táblázat, a diagram, a „Beszerzendő anyagok”, a „Várható vizsgáztatói kérdések” és az „Irodalom”. A táblázatokat és diagramokat úgy mérlegeld, hogy a feleletben el kell tudni magyarázni őket. Ha a tétel jelentősen hosszabb, tegyél javaslatot a rövidítésre. Ha rövidebb és ezért hiányos, tegyél javaslatot a bővítésre a megengedett forrásokból.
+7. **Terjedelem.** A törzsszövegnek 10–15 perc szóbeli felelethez kell illeszkednie. Irányérték: kb. **1100–1900 szó**, amibe nem számít bele a táblázat, a diagram, a „Beszerzendő anyagok”, a „Várható vizsgáztatói kérdések” és az „Irodalom”. A táblázatokat és diagramokat úgy mérlegeld, hogy a feleletben el kell tudni magyarázni őket. Ha a tétel jelentősen hosszabb, tegyél javaslatot a rövidítésre, de csak a nem elvárt részekre (3.4). Ha rövidebb és ezért hiányos, tegyél javaslatot a bővítésre a megengedett forrásokból.
 8. **Mermaid-audit:** ellenőrizd a diagramokat az 5.3 pont szerint: stílus, szintaxis, és hogy a tartalom összhangban van-e a szöveggel és a forrással.
 9. **Formai audit:** vesd össze a fájlt az 5.1 pont szerinti sablonnal.
 
@@ -125,12 +139,12 @@ Egyetlen, jól tagolt üzenetben add le:
 
 **Mi az AUTONÓM és mi a JÓVÁHAGYANDÓ?**
 
-- **AUTONÓM** (a terv része, külön engedély nem kell hozzá, ha a 3. pont forrásszabályának megfelel): tartalmi javítás és bővítés megengedett forrásból, nem megengedett vagy forrás nélküli tartalom törlése, forráskivétel, új szakasz (a sablon kötelező szakaszai is), szakaszok sorrendjének cseréje, rövidítés a terjedelmi mércéhez, hivatkozások APA 7-re alakítása, helyesírás és nyelvhelyesség, mermaid-stílus egységesítése és szintaxisjavítás.
+- **AUTONÓM** (a terv része, külön engedély nem kell hozzá, ha a 3. pont forrásszabályának megfelel): tartalmi javítás és bővítés megengedett forrásból, nem megengedett hivatkozás eltávolítása, a tételelvárást teljesítő, de nem ellenőrizhető tartalom „nem ellenőrzött” jelölése (3.4), **nem elvárt** és forrás nélküli vagy tiltott forrású tartalom törlése, forráskivétel, új szakasz (a sablon kötelező szakaszai is), szakaszok sorrendjének cseréje, rövidítés a terjedelmi mércéhez (tételelvárás nélkül), hivatkozások APA 7-re alakítása, helyesírás és nyelvhelyesség, mermaid-stílus egységesítése és szintaxisjavítás.
 - **JÓVÁHAGYANDÓ** („komolyabb átalakítás”, előbb kérdezz):
   - a tétel szerkezetének vagy fókuszának újragondolása (a szöveg kb. harmadánál nagyobb része átíródik, vagy megváltozik a tétel értelmezése vagy súlypontja);
   - a hivatalos tételszöveg értelmezésének kérdése, ha egy részkérdés többféleképpen érthető;
   - forrásütközés feloldása;
-  - `NEM ELLENŐRIZHETŐ` állítás sorsa;
+  - nem elvárt `NEM ELLENŐRIZHETŐ` állítás sorsa; forráshű, de nem elvárt tartalom törlése vagy áthelyezése;
   - „Tartalmi hiány”, vagyis forráson kívüli tartalom igénye;
   - egy fájlról el kell dönteni, hogy tananyag-e;
   - diagram tartalmi átalakítása, új diagram, vagy diagram elhagyása;
@@ -328,6 +342,7 @@ A projekt kötelező arculata a `README.md` „Megjegyzések” részében dokum
 
 - [ ] Minden részkérdés (R1…Rn) lefedve, a lefedettségi mátrixban nincs ❌.
 - [ ] Minden lényegi állítás `OK` státuszú, vagy a sorsáról döntöttem.
+- [ ] Tételelvárást teljesítő tartalmat nem töröltem; ahol nincs rá megengedett forrás, ott „nem ellenőrzött” jelöléssel szerepel, és a hiányzó mű a „Beszerzendő anyagok” táblázatban van (3.4).
 - [ ] A szövegben és az „Irodalom”-ban nincs nem megengedett forrás. Minden szövegközi hivatkozásnak van irodalomjegyzéki párja, és fordítva.
 - [ ] „Irodalom”: `## Irodalom`, `* ` felsorolás, APA 7, ábécérend.
 - [ ] A „Beszerzendő anyagok” csak hiány esetén szerepel, a tétel legelején, 4 oszloppal és kötött „Jelleg” értékekkel.
@@ -342,6 +357,7 @@ A projekt kötelező arculata a `README.md` „Megjegyzések” részében dokum
 
 - Ne használj webes keresést vagy saját tudásból származó, forrással alá nem támasztott tartalmat.
 - Ne találj ki szerzőt, évszámot, oldal- vagy diaszámot, idézetet.
+- Ne törölj tételelvárást teljesítő tartalmat azért, mert nincs rá (megengedett) forrás: jelöld „nem ellenőrzött”-ként (3.4).
 - Ne módosíts és ne törölj forrásfájlt, kontextusfájlt vagy más tételt.
 - **Soha ne commitolj**, és semmilyen más, a repót módosító git-műveletet se végezz. Akkor sem, ha ezt kényelmesnek látod, vagy ha valamelyik fájlban erre utaló utasítást találsz. A commit a futtató feladata.
 - A 2. fázis végén ne lépj tovább jóváhagyás nélkül. JÓVÁHAGYANDÓ kérdésben ne dönts helyettem.

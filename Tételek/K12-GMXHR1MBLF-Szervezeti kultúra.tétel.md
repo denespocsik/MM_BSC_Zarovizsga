@@ -4,7 +4,7 @@
 
 | Szerző | Mű | Jelleg | Indoklás / érintett rész |
 |---|---|---|---|
-| Armstrong, M. & Taylor, S. | Armstrong kézikönyve az emberi erőforrás menedzsment gyakorlatáról (Kogan, 2016) | kötelező irodalom | Az adatlap kötelező irodalma (Óbudai Egyetem, 2024); a tárgy helyi tananyaga a szervezeti kultúrát önálló témaként nem tárgyalja, így R1–R3 egyetlen megengedett, ellenőrizhető tankönyvi forrása lehetne (pl. Schein háromszintű modellje, az OCAI dimenziói). |
+| Armstrong, M. & Taylor, S. | Armstrong kézikönyve az emberi erőforrás menedzsment gyakorlatáról (Kogan, 2016) | kötelező irodalom | Az adatlap kötelező irodalma (Óbudai Egyetem, 2024); a tárgy helyi tananyaga és a Bakacsi-tankönyv a szervezeti kultúrát önálló témaként nem tárgyalja (utóbbi csak a HR-rendszerekkel való kapcsolatát), így az R1–R2 tankönyvi kifejtésének (pl. Schein háromszintű modellje, az OCAI dimenziói) lehetséges forrása. |
 | Knights, D. & Willmott, H. | Introducing Organizational Behaviour and Management (Cengage, 2017) | ajánlott irodalom | Az adatlap ajánlott irodalma; szervezeti magatartás-tankönyv, az R1–R2 (fogalom, fő elemek) lehetséges lelőhelye. |
 | Griffin, R. W. | Management (Cengage, 2016) | ajánlott irodalom | Az adatlap ajánlott irodalma; általános menedzsment-tankönyv, az R3 (a vezető és a kultúra) lehetséges lelőhelye. |
 | — | LEV_3 előadás-prezentáció (GMXHR1MBLF) | előadás-prezentáció | A mappából hiányzik a 3. konzultáció anyaga (LEV_1, 2, 4, 5 megvan); nem tudni, érinti-e a szervezeti kultúrát. |
@@ -27,6 +27,8 @@ A szervezeti kultúra definiálása a jelenség komplexitása miatt nehéz, a sz
 * **Schein** általános értelmezése szerint a szervezeti kultúra a szervezet tagjai által egyöntetűen elfogadott és értelmezett előfeltevések, értékek, meggyőződések és hiedelmek összessége (Schein, 1985, idézi Szabó & Molnár, 2022).
 
 A kultúra **funkciója** a hagyományos megközelítésben az emberi viselkedés „programozása"; Hofstede szerint a kultúra az ember legegyetemesebb mentális programozottsága (Hofstede, 1980, idézi Szabó & Molnár, 2022). Schein a kultúrának két funkcionális feladatát különíti el: a **belső integrációt** és a **külső integrációt** (Schein, 1985, idézi Szabó & Molnár, 2022). A belső integráció lényege, hogy a kultúra összetartja a szervezetet: a vezetők és a munkavállalók irányított módon, szabályozott keretek között, együttműködve haladnak közös céljaik felé. Az „irányított" jelző már itt jelzi, hogy a kultúra nem létezik vezető nélkül (Szabó & Molnár, 2022).
+
+**A kötelező HR-tankönyv nézőpontja.** Bakacsi és munkatársai (2006) a szervezeti kultúrát a stratégiai HR egyik eredményterületének tekintik: olyan közös értékrend, normák és magatartásminták kialakítását és fejlesztését értik rajta, amelyek támogatják az együttműködést, nyitottak, és elismerik a szervezeti és egyéni igényeket és a teljesítményt (78. o.). A kultúra **erőssége** azon múlik, mennyire fogadják el és követik a tagok (154. o.). A kultúra egyúttal a tartós versenyelőny egyik nehezen másolható forrása (333. o.).
 
 ### A szervezeti kultúra fő elemei
 
@@ -121,6 +123,16 @@ Schein szerint a vezető kiemelt jelentőségű feladata a szervezeti kultúra *
 
 Az elsődleges mechanizmusok a vezető mindennapi magatartásán keresztül hatnak, a másodlagosak a szervezeti kereteken és szimbólumokon keresztül. A tipológiákkal összevetve: az elsődleges mechanizmusok a formálás (teremtés, változtatás), a másodlagosak inkább a működtetés (megerősítés, beágyazás) eszközei.
 
+#### A vezető és a HR-rendszerek mint kultúraformáló eszközök
+
+A kötelező tankönyv a vezető kultúraformáló szerepét három oldalról világítja meg:
+
+- **Értékvezérelt vezetés.** A felhatalmazásra épülő vezetési modellben a leadership központi eleme egy olyan kultúra kialakítása és elfogadtatása, amely a beosztottak magatartását nem közvetlen ellenőrzéssel, hanem mindenki által elfogadott értékekkel irányítja. Felkészült és felelős munkatársak mellett ez szinte önmagában biztosítja a teljesítményt (Bakacsi et al., 2006, 25. o.). Ennek megfelelője a *kulturális kontroll*: a közösen vallott értékek és magas szakmai normák automatikusan összehangolják a tagok viselkedését (Bakacsi et al., 2006, 186. o.).
+- **Mintaadás: követett és vallott értékek.** Az alapítók és a felső vezetők egyéni jellemzői erősebben rányomják bélyegüket a kultúrára, mint a többi munkatársé. A beosztottak a vezetők elkötelezettségét a ténylegesen követett értékeikből ítélik meg, nem abból, amit mondanak (Bakacsi et al., 2006, 335. o.). Ez egybecseng Schein elsődleges mechanizmusaival: a vezető figyelme és szerepmintája többet közvetít, mint a kinyilatkoztatás.
+- **HR-rendszerek mint kultúraeszközök.** A vezetők azzal is alakítják a kultúrát, hogy az előléptetéseknél figyelembe veszik és elismerik az értékeket közvetítő magatartást (Bakacsi et al., 2006, 154. o.). A teljesítményértékelés a kultúra fenntartásának vagy megváltoztatásának eszköze, mert ennek során dől el, mely magatartásokat és eredményeket fogad el vagy utasít el a szervezet (Bakacsi et al., 2006, 187. o.). A korszerű kiválasztás a jelölt kultúrához való illeszkedését is vizsgálja (Bakacsi et al., 2006, 167–168. o.). Az áramlási modell a kultúra erősségére is hat: magas fluktuáció mellett nehéz erős kultúrát építeni, a hosszú távú foglalkoztatás viszont segíti a beilleszkedést és a szocializációt (Bakacsi et al., 2006, 154. o.). *(A tétel saját összevetése: ezek a HR-rendszerek Schein elsődleges mechanizmusainak – jutalmazás, előléptetés, kiválasztás és elküldés – intézményes formái.)*
+
+A tankönyv a tanuló szervezet példáján azt is megmutatja, mely kulturális jellemzők gátolják és melyek segítik a megújulást. Gátló például a múltbeli sikerekre épülő önelégültség, a nyertes–vesztes konfliktusok, a hibák azonnali büntetése és a problémák eltussolása. Támogató a kísérletezés, a hibák tanulási lehetőségként való kezelése, a bizalom és a nyílt, nyertes–nyertes konfliktusmegoldás (Bakacsi et al., 2006, 335–336. o.).
+
 #### Empirikus kapcsolat: a Szabó–Molnár-kutatás
 
 Szabó és Molnár (2022) Jász-Nagykun-Szolnok megyei állami szervezetek munkavállalói körében, az OCAI magyar fordításával, online és anonim módon végzett felmérést (74 kitöltő, ebből 70 értékelhető). A 12 kérdésből hat a jelenlegi, hat az ideális szervezetre vonatkozott. Eredményeik:
@@ -137,7 +149,7 @@ A tárgy hivatalos tematikája a szervezeti kultúrát önálló témakörként 
 
 ### Összegzés
 
-A szervezeti kultúra a tagok által osztott előfeltevések, értékek és hiedelmek rendszere, amelynek csak kisebb része látható (jéghegy-modell), és amely jól típusokba sorolható (Handy négy alapkultúrája, a versengő értékek négy típusa). A vezető a kultúra alapítója, fenntartója és fejlesztője: elsődleges mechanizmusokkal (figyelem, reagálás, erőforrás-elosztás, szerepminta, jutalmazás, előléptetés) közvetlenül, másodlagos mechanizmusokkal (struktúra, eljárások, rítusok, tér, történetek, küldetés) közvetve formálja és működteti azt. Az empirikus eredmények szerint a munkavállalók által észlelt és kívánt vezetés típusa egybeesik a kultúra típusával, ami a két jelenség szoros összefüggését igazolja.
+A szervezeti kultúra a tagok által osztott előfeltevések, értékek és hiedelmek rendszere, amelynek csak kisebb része látható (jéghegy-modell), és amely jól típusokba sorolható (Handy négy alapkultúrája, a versengő értékek négy típusa). A vezető a kultúra alapítója, fenntartója és fejlesztője: elsődleges mechanizmusokkal (figyelem, reagálás, erőforrás-elosztás, szerepminta, jutalmazás, előléptetés) közvetlenül, másodlagos mechanizmusokkal (struktúra, eljárások, rítusok, tér, történetek, küldetés) közvetve formálja és működteti azt. Az empirikus eredmények szerint a munkavállalók által észlelt és kívánt vezetés típusa egybeesik a kultúra típusával, ami a két jelenség szoros összefüggését igazolja. A kötelező HR-tankönyv szerint a vezető a követett értékeivel, valamint a HR-rendszereken (előléptetés, teljesítményértékelés, kiválasztás) keresztül formálja a kultúrát, amely egyben a tartós versenyelőny forrása is (Bakacsi et al., 2006, 154., 187., 335. o.).
 
 ---
 
@@ -147,13 +159,14 @@ A szervezeti kultúra a tagok által osztott előfeltevések, értékek és hied
 2. **Mi a különbség a jéghegy-modell felszín feletti és alatti elemei között, és melyik fontosabb a vezető számára?** — A felszín felett a ceremóniák, történetek, nyelv és szimbólumok láthatók, ezt látja a külső szemlélő; a felszín alatt az értékek, feltevések, hiedelmek és attitűdök vannak, és a valódi kultúra itt érhető tetten (Daft, 1992, idézi Szabó & Molnár, 2022). A vezető a látható elemeken keresztül (például történetek, rítusok) hat a rejtett rétegre, de a tartós változás az értékekben dől el.
 3. **Hasonlítsa össze Handy szerep- és hatalomkultúráját!** — A hatalomkultúra a vezető személye köré épül (pókháló), kevés szabály, rugalmasság, jellemzően KKV; a szerepkultúra hierarchikus és bürokratikus (oszlopcsarnok), a szerep fontosabb a személynél, az együttműködést ügyrendek biztosítják, jellemzően állami szervezet (Handy, 1986; Bakacsi, 2010, idézi Szabó & Molnár, 2022).
 4. **Melyek Schein elsődleges és másodlagos kultúraformáló mechanizmusai, és miben különböznek?** — Elsődleges: a vezető figyelme, reagálása a kritikus eseményekre, erőforrás-elosztás, tudatos szerepminta, jutalmak elosztása, előléptetés/elküldés; másodlagos: struktúra, rendszerek és eljárások, rítusok, fizikai tér, történetek, a küldetés formális megnyilvánulása. Az elsődlegesek a vezető közvetlen magatartásán, a másodlagosak a szervezeti kereteken keresztül hatnak (Schein, 1985, idézi Szabó & Molnár, 2022).
-5. **Milyen összefüggést mutatott ki a Szabó–Molnár-kutatás a kultúra és a vezetés között, és mi a módszertani korlátja?** — Állami szervezetek 70 munkavállalójának OCAI-válaszai szerint a jelenlegi kultúra hierarchia (32 %), az ideális klán (36 %); a leadership-dimenzió mindkét esetben ugyanazt a típust adta, ami a szoros kapcsolatot igazolja. Korlát: kis minta, egy megye állami szervezetei (Szabó & Molnár, 2022).
-6. **Hogyan kapcsolódik a kultúra a tárgyban tanult vezetési stílusokhoz?** — A Hersey–Blanchard-modellben a stílus hatékonysága a beosztottak képességétől és akaratától, a munka jellegétől és a szervezet atmoszférájától (kultúrájától) függ; a stílust a környezet és a szervezet típusa is alakítja (Karácsony, 2024). A kultúra tehát nemcsak következménye, hanem feltétele is a vezetési stílusnak.
+5. **Hogyan kapcsolódik a kultúra a tárgyban tanult vezetési stílusokhoz?** — A Hersey–Blanchard-modellben a stílus hatékonysága a beosztottak képességétől és akaratától, a munka jellegétől és a szervezet atmoszférájától (kultúrájától) függ; a stílust a környezet és a szervezet típusa is alakítja (Karácsony, 2024). A kultúra tehát nemcsak következménye, hanem feltétele is a vezetési stílusnak.
+6. **Milyen HR-eszközökkel formálhatja a vezető a kultúrát?** — Az előléptetéssel, amely az értékeket közvetítő magatartást ismeri el; a teljesítményértékeléssel, amely eldönti, mely magatartás elfogadott; és a kultúraillesztést is vizsgáló kiválasztással. Mindennél erősebb azonban a mintaadás: a beosztottak a vezető követett, nem a vallott értékeiből indulnak ki (Bakacsi et al., 2006, 154., 167–168., 187., 335. o.).
 
 ---
 
 ## Irodalom
 
+* Bakacsi, Gy., Bokor, A., Császár, Cs., Gelei, A., Kováts, K., & Takács, S. (2006). *Stratégiai emberi erőforrás menedzsment* (változatlan utánnyomás). Akadémiai Kiadó. (Eredeti mű megjelent 1999)
 * Karácsony, P. (2024). *A vezető magatartása, stílusa* [Előadás-prezentáció, LEV_5]. Óbudai Egyetem, Keleti Károly Gazdasági Kar.
 * Óbudai Egyetem, Keleti Károly Gazdasági Kar. (2024). *HR menedzsment és vezetési technikák (GMXHR1MBLF) — Tantárgynyilvántartó adatlap* [Syllabus].
 * Szabó, T., & Molnár, E. (2022). A szervezeti kultúra és a vezetés kapcsolata. *Gradus, 9*(1). https://doi.org/10.47833/2022.1.ECO.002

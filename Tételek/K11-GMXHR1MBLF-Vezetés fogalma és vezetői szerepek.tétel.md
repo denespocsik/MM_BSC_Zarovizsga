@@ -141,11 +141,21 @@ A vezetéselméletek több ponton közvetlenül fogalmaznak a teljesítményről
 
 A rossz vezetői stílus teljesítményrontó hatását az „elviselhetetlen főnök" típusai szemléltetik (Rue és Byars nyomán): az *alkalmatlan, de nyájas* főnök a Peter-elv áldozata, nyakig ül a gondjaiban; a *kiállhatatlan* főnök idővel önrombolóvá válik, vitázni hiábavaló vele; az *alkalmas, de tunya* főnök képes volna a feladatára, de nem motivált, ezért beosztottai nehezen teljesítenek színvonalasan; a *ráhagyó* főnök semmivel nem törődik (Karácsony, 2024c, 26–27. dia).
 
+**Vezetési modell és teljesítmény a kötelező tankönyvben.** Bakacsi és munkatársai (2006, 18–31. o.) a vezetési stílus és a teljesítmény viszonyát három korszak („paradigma”) vezetési modelljén mutatják be. A korszakokat a környezet, a munkavállalók érettsége és motivációja, valamint az ezekhez illő szervezeti és vezetési modell különbözteti meg; mindegyikhez saját „teljesítményképlet” tartozik:
+
+| Paradigma | Munkavállaló | Illeszkedő vezetési stílus | Kontroll | Teljesítményképlet |
+|---|---|---|---|---|
+| Múlt („rendszer”) | alacsony érettség, alacsonyabb rendű, külső motiváció | autokratikus–paternalista, diktáló és eladó, feladatorientált; X-emberkép | magatartáskontroll | specializáció + szabályozottság |
+| Jelen („participáció”) | képzett, de az elismerés és a státusz motiválja | participatív–részvételi, megegyezéses eredménycélok (MbO) | teljesítmény-, főleg pénzügyi kontroll | delegálás + pénzügyi kontroll |
+| Jövő („empowerment”) | magasan képzett, önmegvalósító, belső motiváció | átalakító, értékvezérelt vezetés; a delegálás felhatalmazássá (empowerment) válik; Y-emberkép | teljesítménykontroll, kéthurkos tanulás | tudás + felhatalmazás |
+
+A tanulság: a stílus hatása a beosztottak érettségétől függ. A „jelen” munkavállalója csak a döntésekbe való bevonásért cserébe vállal felelősséget; ha a részvétel elmarad, a kezdeményezés „elolvad” (Bakacsi et al., 2006, 29–30. o.). Az empowerment ennél több: a beosztott a végrehajtáshoz szükséges erőforrásokat is megkapja, és ehhez jutalom és fejlesztés társul (Bakacsi et al., 2006, 26. o.).
+
 > ⚠️ **Tartalmi hiány:** a Fiedler-modellnek az a szabálya, hogy a helyzet kedvezősége szerint mikor a feladat-, mikor a kapcsolatorientált vezető hatékonyabb, a helyi tananyagban nem szerepel; az ajánlott irodalomból (Griffin) pótolható.
 
 ### Összegzés
 
-A vezetés az erőforrások hatékony és eredményes felhasználására irányuló tevékenység, amely a menedzsment négy funkciója közül az emberekre, a viselkedés tudatos befolyásolására és a motivációra összpontosít. A vezető Mintzberg szerint személyközi, információs és döntési szerepeket tölt be, amelyekhez a hierarchia szintjétől függő arányban technikai, humán és konceptuális készség kell. A vezetési stílus a vezető tartós magatartásmódja; a döntésközpontú, a tulajdonság-, a személyiség–viselkedés és a szituációs elméletek más-más oldalról írják le. A teljesítményre gyakorolt hatása a motiváción keresztül érvényesül: a participatív, csoportközpontú és a helyzethez igazított stílus növeli, a főnöki, félelemre épülő magatartás rontja a szervezeti teljesítményt.
+A vezetés az erőforrások hatékony és eredményes felhasználására irányuló tevékenység, amely a menedzsment négy funkciója közül az emberekre, a viselkedés tudatos befolyásolására és a motivációra összpontosít. A vezető Mintzberg szerint személyközi, információs és döntési szerepeket tölt be, amelyekhez a hierarchia szintjétől függő arányban technikai, humán és konceptuális készség kell. A vezetési stílus a vezető tartós magatartásmódja; a döntésközpontú, a tulajdonság-, a személyiség–viselkedés és a szituációs elméletek más-más oldalról írják le. A teljesítményre gyakorolt hatása a motiváción keresztül érvényesül: a participatív, csoportközpontú és a helyzethez igazított stílus növeli, a főnöki, félelemre épülő magatartás rontja a szervezeti teljesítményt. A kötelező tankönyv szerint a hatékony stílus a munkavállalók érettségétől függ: a szabályozásra épülő vezetéstől a részvételen át a felhatalmazásig változik a teljesítmény képlete is (Bakacsi et al., 2006, 18–31. o.).
 
 ---
 
@@ -156,11 +166,13 @@ A vezetés az erőforrások hatékony és eredményes felhasználására irányu
 3. **Hogyan változik a három készség súlya a hierarchiában?** — A felső vezetésnél a konceptuális, a középvezetésnél a humán, a közvetlen munkairányítóknál a technikai készség az elsődleges; a technikai tanulható, a humán fejleszthető, a konceptuális adottság (Karácsony, 2024b, 7., 14. dia).
 4. **Mi a különbség a döntésközpontú és a szituációs elméletek között?** — A döntésközpontú elméletek (Lewin, Likert, Tannenbaum–Schmidt) azt vizsgálják, hogyan dönt a vezető és mennyi részvételt enged; a szituációs elméletek (Vroom–Yetton, Hersey–Blanchard, Fiedler) szerint a stílus nem a személyiségtől, hanem a helyzettől függ, ezért ugyanaz a vezető más helyzetben más stílust alkalmaz (Karácsony, 2024c, 4. dia).
 5. **Melyik stílus a leghatékonyabb a teljesítmény szempontjából?** — Likert szerint a participatív, támogató stílus; Blake és Mouton szerint a (9,9) csoportközpontú vezetés, ahol a teljesítmény forrása az emberek összefogása; a szituációs elméletek azonban figyelmeztetnek, hogy a hatékonyság a beosztottak munkaképességétől és akaratától, a munka jellegétől és a szervezet kultúrájától is függ (Karácsony, 2024c, 7., 20., 22. dia).
+6. **Mi a különbség a participáció és az empowerment között?** — A participatív vezetés bevonja a beosztottat a döntésbe, cserébe a felelősségvállalásáért; az empowerment ennél több, mert a döntéshez és a végrehajtáshoz szükséges erőforrásokat is átadja, és jutalommal és fejlesztéssel párosul. A tankönyv teljesítményképlete szerint a participáció korszakában a teljesítmény a delegálásból és a pénzügyi kontrollból, az empowermentében a tudásból és a felhatalmazásból adódik (Bakacsi et al., 2006, 26–30. o.).
 
 ---
 
 ## Irodalom
 
+* Bakacsi, Gy., Bokor, A., Császár, Cs., Gelei, A., Kováts, K., & Takács, S. (2006). *Stratégiai emberi erőforrás menedzsment* (változatlan utánnyomás). Akadémiai Kiadó. (Eredeti mű megjelent 1999)
 * Karácsony, P. (2024a). *Human Resource Management and leadership techniques* [Előadás-prezentáció, LEV_2]. Óbudai Egyetem, Keleti Károly Gazdasági Kar.
 * Karácsony, P. (2024b). *Menedzsment – Menedzser feladatai és funkciói* [Előadás-prezentáció, LEV_4]. Óbudai Egyetem, Keleti Károly Gazdasági Kar.
 * Karácsony, P. (2024c). *A vezető magatartása, stílusa* [Előadás-prezentáció, LEV_5]. Óbudai Egyetem, Keleti Károly Gazdasági Kar.

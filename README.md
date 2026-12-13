@@ -69,12 +69,12 @@ Ez a repó a 2026/27-es tanév őszi záróvizsgájára készülő tételkidolgo
 | [K05](Tételek/K05-GMXMD1MBLF-Vezet%C5%91i%20st%C3%ADlusok.t%C3%A9tel.md) | Vezetői stílusok | Menedzsment alapjai | GMXMD1MBLF | ✅ 2026-10-02 |
 | [K06](Tételek/K06-GMXMD1MBLF-Motiv%C3%A1ci%C3%B3s%20elm%C3%A9letek.t%C3%A9tel.md) | Motivációs elméletek | Menedzsment alapjai | GMXMD1MBLF | ✅ 2026-10-02 |
 | [K07](Tételek/K07-GMXMD1MBLF-D%C3%B6nt%C3%A9s%20mint%20vezet%C5%91i%20feladat.t%C3%A9tel.md) | Döntés mint vezetői feladat, döntési modellek | Menedzsment alapjai | GMXMD1MBLF | ✅ 2026-10-02 |
-| [K08](Tételek/K08-GMXHR1MBLF-HRM%20fogalma,%20c%C3%A9ljai,%20f%C5%91%20funkci%C3%B3i,%20HR%20strat%C3%A9gia.t%C3%A9tel.md) | HRM fogalma, céljai, fő funkciói, HR stratégia | HR menedzsment és vez. tech. | GMXHR1MBLF | 🔎 2026-10-17 |
-| [K09](Tételek/K09-GMXHR1MBLF-Munkaer%C5%91-tervez%C3%A9s%20%C3%A9s%20toborz%C3%A1s.t%C3%A9tel.md) | Munkaerő tervezés és toborzás | HR menedzsment és vez. tech. | GMXHR1MBLF | 🔎 2026-10-17 |
-| [K10](Tételek/K10-GMXHR1MBLF-Kiv%C3%A1laszt%C3%A1si%20folyamat%20%C3%A9s%20m%C3%B3dszerek.t%C3%A9tel.md) | Kiválasztási folyamat és módszerek | HR menedzsment és vez. tech. | GMXHR1MBLF | ⏳ 2026-11-06 |
-| [K11](Tételek/K11-GMXHR1MBLF-Vezet%C3%A9s%20fogalma%20%C3%A9s%20vezet%C5%91i%20szerepek.t%C3%A9tel.md) | Vezetés fogalma és vezetői szerepek | HR menedzsment és vez. tech. | GMXHR1MBLF | ✅ 2026-10-17 |
-| [K12](Tételek/K12-GMXHR1MBLF-Szervezeti%20kult%C3%BAra.t%C3%A9tel.md) | Szervezeti kultúra | HR menedzsment és vez. tech. | GMXHR1MBLF | ✅ 2026-10-17 |
-| [K13](Tételek/K13-GMXHR1MBLF-Teljes%C3%ADtm%C3%A9nymenedzsment%20%C3%A9s%20%C3%A9rt%C3%A9kel%C3%A9s.t%C3%A9tel.md) | Teljesítmény menedzsment és értékelés | HR menedzsment és vez. tech. | GMXHR1MBLF | 🔎 2026-10-17 |
+| [K08](Tételek/K08-GMXHR1MBLF-HRM%20fogalma,%20c%C3%A9ljai,%20f%C5%91%20funkci%C3%B3i,%20HR%20strat%C3%A9gia.t%C3%A9tel.md) | HRM fogalma, céljai, fő funkciói, HR stratégia | HR menedzsment és vez. tech. | GMXHR1MBLF | ✅ 2026-12-13 |
+| [K09](Tételek/K09-GMXHR1MBLF-Munkaer%C5%91-tervez%C3%A9s%20%C3%A9s%20toborz%C3%A1s.t%C3%A9tel.md) | Munkaerő tervezés és toborzás | HR menedzsment és vez. tech. | GMXHR1MBLF | ✅ 2026-12-13 |
+| [K10](Tételek/K10-GMXHR1MBLF-Kiv%C3%A1laszt%C3%A1si%20folyamat%20%C3%A9s%20m%C3%B3dszerek.t%C3%A9tel.md) | Kiválasztási folyamat és módszerek | HR menedzsment és vez. tech. | GMXHR1MBLF | ✅ 2026-12-13 |
+| [K11](Tételek/K11-GMXHR1MBLF-Vezet%C3%A9s%20fogalma%20%C3%A9s%20vezet%C5%91i%20szerepek.t%C3%A9tel.md) | Vezetés fogalma és vezetői szerepek | HR menedzsment és vez. tech. | GMXHR1MBLF | ✅ 2026-12-13 |
+| [K12](Tételek/K12-GMXHR1MBLF-Szervezeti%20kult%C3%BAra.t%C3%A9tel.md) | Szervezeti kultúra | HR menedzsment és vez. tech. | GMXHR1MBLF | ✅ 2026-12-13 |
+| [K13](Tételek/K13-GMXHR1MBLF-Teljes%C3%ADtm%C3%A9nymenedzsment%20%C3%A9s%20%C3%A9rt%C3%A9kel%C3%A9s.t%C3%A9tel.md) | Teljesítmény menedzsment és értékelés | HR menedzsment és vez. tech. | GMXHR1MBLF | ✅ 2026-12-13 |
 | [K14](Tételek/K14-GIXVS2MBLF-Controlling%20szeml%C3%A9letm%C3%B3d%20%C3%A9s%20rendszer.t%C3%A9tel.md) | Controlling szemléletmód és rendszer szerepe | Vezetői számvitel és controlling | GIXVS2MBLF | ✅ 2026-10-17 |
 | [K15](Tételek/K15-GIXVS2MBLF-Controlling%20inform%C3%A1ci%C3%B3s%20rendszere.t%C3%A9tel.md) | Controlling információs rendszere, VIM | Vezetői számvitel és controlling | GIXVS2MBLF | ✅ 2026-10-17 |
 | [K16](Tételek/K16-GIXVS2MBLF-K%C3%B6lts%C3%A9gsz%C3%A1m%C3%ADt%C3%A1s%20a%20controllingban.t%C3%A9tel.md) | Költségszámítás szerepe a controllingban | Vezetői számvitel és controlling | GIXVS2MBLF | ✅ 2026-10-17 |
@@ -170,6 +170,7 @@ A Projektmenedzser tételsor (P01–P20) Neptun kódjai: GIEAV2MBLF (P01–P05),
 ```
 /
 ├── README.md                                           # Ez a fájl
+├── Tétel revíziós prompt.md                            # Tételenkénti revízió promptja (Claude Cowork), 1.2: a tételelvárás védelme
 ├── .github/
 │   ├── workflows/release-pdfs.yml                      # Kiadáskor a Tételek/ összes .md-jét PDF-be rendereli, és két zipként csatolja a kiadáshoz: Vállalatirányítás (K+V) és Projektmenedzser (K+P)
 │   ├── pdf-render/                                     # A workflow renderelő szkriptje (render-pdfs.mjs) és npm-függőségei (package.json)
@@ -192,7 +193,6 @@ A Projektmenedzser tételsor (P01–P20) Neptun kódjai: GIEAV2MBLF (P01–P05),
 │
 ├── Kontextus fájlok/                                   # Tantárgy-szintű kontextusanyagok + Tétel-Tárgy Mátrix
 │   ├── Tétel-Tárgy Mátrix.md
-│   ├── Tétel revíziós prompt.md                        # Tételenkénti revízió promptja (Claude Cowork)
 │   ├── Tétel revíziós prompt - GMXIR1MBLF tananyag-feldolgozás.md   # GMXIR1MBLF tananyag-feldolgozó és V06–V10 kidolgozó prompt (Claude Cowork)
 │   ├── Tétel kidolgozó sub-agent prompt - GMXIR1MBLF V08-V10.md       # Felügyelet nélküli (sub-agent) tételkidolgozó prompt: közös törzs + V08/V09/V10 paraméterek
 │   ├── Komplex I. - Menedzsment alapjai (GMXMD1MBLF).kontextus.md
@@ -300,4 +300,4 @@ A Projektmenedzser tételsor (P01–P20) Neptun kódjai: GIEAV2MBLF (P01–P05),
 
 A tételek PDF-változata a [Letöltés (PDF)](#letöltés-pdf) szakaszban leírt kiadásokból tölthető le.
 
-*Utolsó frissítés: 2026. december 12. — Tömörebb PDF-nyomtatási kép: 10 pt-os törzsszöveg, 9 pt-os táblázatok, kisebb margók, és a táblázatok sorhatáron átmehetnek a következő oldalra (K01: 8 → 4 oldal). A korábbi változások részletei az egyes commitoknál találhatók.*
+*Utolsó frissítés: 2026. december 13. — A HR-tárgy kötelező tankönyve (Bakacsi et al., 2006) alapján bővült a GMXHR1MBLF kontextusfájl, és lezárult a K08–K13 revíziója (mind ✅); a tankönyv PDF-je Git LFS-be kerül. A revíziós prompt 1.2-es változata (csak a gyökérben) szerint a tételben elvárt tartalom forrás nélkül sem törölhető, csak „nem ellenőrzött” jelölést kap.*
